@@ -759,7 +759,7 @@
     "category": "stranger",
     "strandName": "Jose Bermudez",
     "strandStep": 1,
-    "strandTotal": 1,
+    "strandTotal": 3,
     "region": "Vice City (Downtown)",
     "landmark": "IAA Friends of Freedom memorial wall",
     "coords": [702, 528],
@@ -771,8 +771,8 @@
       "Head to the IAA Friends of Freedom memorial wall in Downtown Vice City (Chapter 3+).",
       "Speak with Jose Bermudez to begin investigating old bunker leads."
     ],
-    "followUpIds": [],
-    "followUpNote": "Standalone investigative strand starting at the memorial wall. No separate pin follow-up.",
+    "followUpIds": [87],
+    "followUpNote": "Follow-up: Pin #87 (Sharktooth Island Bunker) and Pin #88 (Big Pine IAA Black Site) to complete the Project Rumba bunker strand.",
     "isCoreTrophyStrand": false
   },
   {
@@ -1605,5 +1605,246 @@
     ],
     "followUpIds": [],
     "followUpNote": "Standalone random encounter (no follow-up encounter)."
+  },
+  {
+    "id": 77,
+    "title": "Randy Kozlov — Part 1: Leonida Auto World & Wish List",
+    "category": "stranger",
+    "strandName": "Randy Kozlov",
+    "strandStep": 1,
+    "strandTotal": 2,
+    "region": "Vice City (Balsero)",
+    "landmark": "Leonida Auto World, Balsero",
+    "coords": [592, 514],
+    "timeOfDay": "anytime",
+    "timeLabel": "Anytime · Chapter 3+",
+    "protagonist": "either",
+    "triggerSummary": "Unlock Randy's Wish List in Chapter 3 after 'Clonin' Keys, Makin' Gs' and check target leads from his Balsero showroom.",
+    "howToTrigger": [
+      "Reach Chapter 3 and complete the setup mission 'Clonin' Keys, Makin' Gs' to receive the Key Cloner phone app.",
+      "Visit Randy Kozlov at Leonida Auto World in Balsero or open Map > Robberies > Randy's Wish List for target vehicle tips.",
+      "Deliver undamaged cars (stop by a repair bay just north of the showroom if needed) and watch for follow-up contracts like '¡Dale Mamba!' in Leaf Links."
+    ],
+    "followUpIds": [78],
+    "followUpNote": "Follow-up: Pin #78 (Randy Kozlov — Part 2: Delivery Day) at Millport Docks.",
+    "isCoreTrophyStrand": false
+  },
+  {
+    "id": 78,
+    "title": "Randy Kozlov — Part 2: Delivery Day (Millport Docks)",
+    "category": "stranger",
+    "strandName": "Randy Kozlov",
+    "strandStep": 2,
+    "strandTotal": 2,
+    "region": "Lummox County (Millport)",
+    "landmark": "Millport export docks",
+    "coords": [694, 236],
+    "timeOfDay": "anytime",
+    "timeLabel": "Anytime · Chapter 3+ Finale",
+    "protagonist": "either",
+    "triggerSummary": "Conclude Randy's Wish List vehicle strand with the final export convoy run to Millport Docks.",
+    "howToTrigger": [
+      "Complete Randy's Wish List leads from Pin #77 until 'Delivery Day' unlocks in Chapter 3+.",
+      "Bring weapons and armor for the convoy drive from Balsero up to the Millport export docks."
+    ],
+    "prerequisiteId": 77,
+    "followUpIds": [],
+    "followUpNote": "Final mission in Randy Kozlov's export strand (started at Pin #77). No further follow-up.",
+    "isCoreTrophyStrand": false
+  },
+  {
+    "id": 79,
+    "title": "Circles of Hell (\"Welcome to the Hellhole\" Garage)",
+    "category": "event",
+    "region": "Port Gellhorn",
+    "landmark": "Corner house off Gellhorn Ave (N of Stash House)",
+    "coords": [278, 336],
+    "timeOfDay": "late-night",
+    "timeLabel": "Late Night · 22:00–04:00",
+    "protagonist": "solo",
+    "triggerSummary": "Approach the open red-lit garage playing loud metal music solo in north Port Gellhorn late at night.",
+    "howToTrigger": [
+      "Go completely solo (leave your partner behind; the garage door stays shut during a hangout).",
+      "Visit northern Port Gellhorn off Gellhorn Avenue overlooking Draper Bay between 10:00 PM and 4:00 AM (00:00–04:00 safest), north of Kolt & Associates Stash House and one block south of the water tower.",
+      "Look for 'Welcome to the Hellhole!' painted near the doorway, step into the red-lit garage, talk to the two NPCs inside, and play along."
+    ],
+    "followUpIds": [],
+    "followUpNote": "Standalone secret encounter (grants permanent Max Health boost & unique shotgun; no follow-up pin)."
+  },
+  {
+    "id": 80,
+    "title": "Lake Tallaloko Mystery Box (\"Mind Maze\")",
+    "category": "event",
+    "region": "Lummox County",
+    "landmark": "East/SE shore of Lake Tallaloko (N of Millport)",
+    "coords": [644, 196],
+    "timeOfDay": "anytime",
+    "timeLabel": "Anytime",
+    "protagonist": "either",
+    "triggerSummary": "Step inside the open middle shipping container at the Lake Tallaloko work camp and interact with the '???' box.",
+    "howToTrigger": [
+      "Head to the unmarked logging/work camp along the east-southeast shore of Lake Tallaloko, just north of Millport (near a barbecue, cooler, and picnic table).",
+      "Walk into the open middle shipping container (orange/yellow) and interact with the '???' mystery box on the workbench.",
+      "Complete the resulting obstacle course sequence to earn a permanent Max Stamina boost."
+    ],
+    "followUpIds": [],
+    "followUpNote": "Standalone secret encounter (no follow-up pin)."
+  },
+  {
+    "id": 81,
+    "title": "Sunlite Motel Staircase Encounter",
+    "category": "event",
+    "region": "Vice Beach (Ocean Beach)",
+    "landmark": "Sunlite Motel, Shore Drive (opposite Sandy Muscles Gym)",
+    "coords": [848, 532],
+    "timeOfDay": "day",
+    "timeLabel": "Midday · 12:00–13:00",
+    "protagonist": "solo",
+    "triggerSummary": "Arrive solo at Sunlite Motel right between 12:00 and 13:00, try door 3C upstairs, then walk down the far stairs.",
+    "howToTrigger": [
+      "Travel solo to the Sunlite Motel on Shore Drive in Ocean Beach (opposite Sandy Muscles Gym) right between 12:00 PM and 1:00 PM.",
+      "Climb the front awning stairs to the 2nd-floor balcony, try the first apartment door on your right (3C — locked), then walk to the far end and take the opposite stairs down.",
+      "Round the alley to the front street to trigger the commotion outside, then head back upstairs to enter the now-unlocked room."
+    ],
+    "followUpIds": [],
+    "followUpNote": "Standalone secret encounter (yields suppressed Little Friend W-10 SMG; no follow-up pin)."
+  },
+  {
+    "id": 82,
+    "title": "By Invitation Only (Capri Cops & Living Statue)",
+    "category": "event",
+    "region": "Mariana County (Capri)",
+    "landmark": "Beacon Circle (near Bean Machine & Living Statue)",
+    "coords": [276, 536],
+    "timeOfDay": "anytime",
+    "timeLabel": "Anytime · Casual attire",
+    "protagonist": "either",
+    "triggerSummary": "Wear cheap/casual clothes at Capri's Beacon Circle, provoke the Living Statue or patrolling cops, and surrender immediately.",
+    "howToTrigger": [
+      "Change into cheap or casual clothing (avoid luxury attire) and visit Beacon Circle in Capri near the Bean Machine and gold Living Statue performer.",
+      "Interact with the Living Statue (tip/steal/provoke) or keep talking back to patrolling Capri officers until you draw a 1–2 star Wanted Level.",
+      "Surrender immediately without fighting or fleeing to trigger the hidden side mission."
+    ],
+    "followUpIds": [],
+    "followUpNote": "Standalone secret mission (no follow-up pin).",
+    "missable": true,
+    "missableNote": "Contains the missable CPD Moreland 850 shotgun during the off-site escape sequence."
+  },
+  {
+    "id": 83,
+    "title": "Leonida Ecological Society (\"Ecology 101\")",
+    "category": "random",
+    "region": "Kelly County (Port Gellhorn East)",
+    "landmark": "Woods SE of Gellhorn Roadhouse (near I-404 roadworks)",
+    "coords": [328, 388],
+    "timeOfDay": "day",
+    "timeLabel": "Daytime · Listen for gunfire",
+    "protagonist": "either",
+    "triggerSummary": "Listen for gunfire in the woods southeast of Gellhorn Roadhouse and win the $250 timed shooting contest.",
+    "howToTrigger": [
+      "Explore the wooded area east of Port Gellhorn near the road construction site southeast of Gellhorn Roadhouse (along I-404) on foot or slowly by vehicle.",
+      "Listen for distant gunshots and shouting, click L3 + R3 (Focus) to locate the makeshift range in the trees, and beat the trio in the $250 iguana-shooting contest."
+    ],
+    "followUpIds": [],
+    "followUpNote": "Standalone random encounter (grants permanent Max Focus boost; no follow-up pin)."
+  },
+  {
+    "id": 84,
+    "title": "Shoeless Keys Merman Content Shoot",
+    "category": "random",
+    "region": "Leonida Keys (Shoeless Keys)",
+    "landmark": "Western Shoeless Keys sandy islet (NW of Key Lento)",
+    "coords": [586, 756],
+    "timeOfDay": "day",
+    "timeLabel": "Daytime",
+    "protagonist": "either",
+    "triggerSummary": "Boat or swim to the secluded western Shoeless Keys islet and help the costumed streamer on the beach.",
+    "howToTrigger": [
+      "Take a boat or swim to the small uninhabited sandy islet in the western Shoeless Keys (northwest of Key Lento, between Gambit Bay and Peregrine Bay).",
+      "Approach the NPC filming on the southeastern shore, play along with the dialogue choices, and pick up the nearby spray bottle when asked."
+    ],
+    "followUpIds": [],
+    "followUpNote": "Standalone random encounter (grants permanent +3% Focus boost; no follow-up pin)."
+  },
+  {
+    "id": 85,
+    "title": "Belpoint Dock Shack (\"Productivity Rant\")",
+    "category": "random",
+    "region": "Mariana County (Belpoint Island)",
+    "landmark": "Northern dock shack, Belpoint Island",
+    "coords": [164, 550],
+    "timeOfDay": "anytime",
+    "timeLabel": "Anytime",
+    "protagonist": "either",
+    "triggerSummary": "Walk around the northern dock of Belpoint Island and interact with the shut-in ranting through a shack window.",
+    "howToTrigger": [
+      "Travel west of Capri to Belpoint Island and explore the northern waterfront dock area on foot.",
+      "Listen for a frantic monologue coming from a barricaded dock shack and engage via the window dialogue prompts."
+    ],
+    "followUpIds": [],
+    "followUpNote": "Standalone ambient random encounter (no follow-up pin)."
+  },
+  {
+    "id": 86,
+    "title": "Mill Station Radar Base Secret Lab",
+    "category": "event",
+    "region": "Mariana County (Grassrivers)",
+    "landmark": "Mill Station Radar Base (N of Watson Bay)",
+    "coords": [434, 686],
+    "timeOfDay": "anytime",
+    "timeLabel": "Anytime",
+    "protagonist": "either",
+    "triggerSummary": "Infiltrate the abandoned radar base north of Watson Bay via the roof hatch to find its hidden underground lab.",
+    "howToTrigger": [
+      "Head north of Watson Bay into the Grassrivers toward the fenced Mill Station Radar Base (west of the wetlands circuit/landfill).",
+      "Slip past the perimeter via the broken fence/security checkpoint, climb the ladder to the roof hatch, clear the lower rooms, and check the tray next to the examination chair."
+    ],
+    "followUpIds": [],
+    "followUpNote": "Standalone secret facility event (grants permanent Max Health boost & Hostile Super400 shotgun; no follow-up pin)."
+  },
+  {
+    "id": 87,
+    "title": "Project Rumba — Part 2: Sharktooth Island Bunker",
+    "category": "event",
+    "strandName": "Jose Bermudez",
+    "strandStep": 2,
+    "strandTotal": 3,
+    "region": "Leonard County (Sharktooth Island)",
+    "landmark": "Sharktooth Island sandbar (N of Waning Sands)",
+    "coords": [758, 272],
+    "timeOfDay": "anytime",
+    "timeLabel": "Anytime · Chapter 3+",
+    "protagonist": "either",
+    "triggerSummary": "Cross to Sharktooth Island north of Waning Sands and open the fenced bunker with code 010317.",
+    "howToTrigger": [
+      "After meeting Jose Bermudez at Pin #34 and inspecting his Little Cuba apartment, travel by boat or swim to the small sandbar north of Waning Sands (SE of Richard Barebone State Park).",
+      "Enter keypad code 010317 at the fenced bunker, restore power inside, and open the safe for the next coordinates."
+    ],
+    "prerequisiteId": 34,
+    "followUpIds": [88],
+    "followUpNote": "Follow-up: Pin #88 (Project Rumba — Part 3: Big Pine IAA Black Site) to complete the mystery."
+  },
+  {
+    "id": 88,
+    "title": "Project Rumba — Part 3: Big Pine IAA Black Site",
+    "category": "event",
+    "strandName": "Jose Bermudez",
+    "strandStep": 3,
+    "strandTotal": 3,
+    "region": "Mariana County (Big Pine)",
+    "landmark": "Woods south of SR-82 near Big Pine",
+    "coords": [396, 642],
+    "timeOfDay": "anytime",
+    "timeLabel": "Anytime · After Pin #87",
+    "protagonist": "either",
+    "triggerSummary": "Open the hidden forest hatch near Big Pine with code 085355 and complete the underground sequence.",
+    "howToTrigger": [
+      "After clearing Sharktooth Island (Pin #87), search the woods south of Highway 82 near Big Pine on the NW Grassrivers border.",
+      "Input tree keypad code 085355 to open the ground hatch, press the control room button, and sit in the green-lit side room.",
+      "Use Focus (L3 + R3) on the reception clock during the sequence; keypad code is 090607 and terminal login is PRESIDENT RUSSO / 0612."
+    ],
+    "prerequisiteId": 87,
+    "followUpIds": [],
+    "followUpNote": "Final bunker in Jose Bermudez's Project Rumba sequence (Pin #34 → Pin #87 → Pin #88). No further follow-up."
   }
 ]

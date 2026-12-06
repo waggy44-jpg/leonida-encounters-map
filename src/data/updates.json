@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-06-v3",
+    "date": "2026-12-06",
+    "title": "12 New Strangers, Secret Events & Stat-Boost Encounters",
+    "summary": "Weekly update adding Randy Kozlov's export strand, 6 hidden stat-boost/weapon secrets, and 4 community-verified random encounters across Leonida.",
+    "addedPinIds": [
+      77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88
+    ],
+    "highlights": [
+      "Added Randy Kozlov's 2-part Strangers & Freaks vehicle export strand (#77 Balsero → #78 Millport Docks)",
+      "Added secret events & stat-boost encounters: Circles of Hell (#79), Lake Tallaloko Mind Maze (#80), Sunlite Motel (#81), and Mill Station Secret Lab (#86)",
+      "Added Capri's hidden 'By Invitation Only' encounter (#82) plus Project Rumba bunker follow-ups at Sharktooth Island (#87) & Big Pine (#88)",
+      "Added notable random encounters: Ecology 101 Shooting Contest (#83), Shoeless Keys Merman (#84), and Belpoint Productivity Rant (#85)"
+    ]
+  },
+  {
     "id": "2026-12-06-v2",
     "date": "2026-12-06",
     "title": "24 Secret Events, Categorised List View & Fold 7 PWA",
