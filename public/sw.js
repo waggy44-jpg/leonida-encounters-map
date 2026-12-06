@@ -1,4 +1,4 @@
-const SHELL_CACHE = 'leonida-shell-v4';
+const SHELL_CACHE = 'leonida-shell-v5';
 const TILES_CACHE = 'leonida-tiles-v2';
 
 const SCOPE = self.registration.scope;
@@ -13,7 +13,13 @@ const PRECACHE_URLS = [
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(SHELL_CACHE).then((cache) => cache.addAll(PRECACHE_URLS))
+    caches
+      .open(SHELL_CACHE)
+      .then((cache) =>
+        cache.addAll(
+          PRECACHE_URLS.map((u) => new Request(u, { cache: 'no-cache' }))
+        )
+      )
   );
   self.skipWaiting();
 });
@@ -57,7 +63,7 @@ self.addEventListener('fetch', (event) => {
   // Navigations: network-first with offline shell fallback
   if (req.mode === 'navigate') {
     event.respondWith(
-      fetch(req)
+      fetch(req.url, { cache: 'no-cache' })
         .then((response) => {
           if (response.ok) {
             const copy = response.clone();
