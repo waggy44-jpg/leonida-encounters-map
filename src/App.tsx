@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import {
+  Bell,
   Compass,
   Download,
   Eye,
@@ -8,12 +9,14 @@ import {
   Minimize2,
   Minus,
   Plus,
+  Sparkles,
   X,
 } from 'lucide-react';
 import { ENCOUNTERS, ENCOUNTERS_BY_ID } from './data/encounters';
 import { useCompletedPins } from './hooks/useCompletedPins';
 import { useExpandedLayout } from './hooks/useExpandedLayout';
 import { usePwaInstall } from './hooks/usePwaInstall';
+import { useUpdateLog } from './hooks/useUpdateLog';
 import { LeonidaMap } from './components/LeonidaMap';
 import { PinDetailSheet } from './components/PinDetailSheet';
 import { BottomDock } from './components/BottomDock';
@@ -21,6 +24,7 @@ import { SearchSheet } from './components/SearchSheet';
 import { ListViewSheet } from './components/ListViewSheet';
 import { DEFAULT_FILTERS, FilterSheet, type FilterState } from './components/FilterSheet';
 import { ProgressSheet } from './components/ProgressSheet';
+import { UpdateLogSheet } from './components/UpdateLogSheet';
 import { TIME_META } from './utils/encounterUi';
 
 export function App() {
@@ -28,6 +32,7 @@ export function App() {
     useCompletedPins();
   const isExpandedLayout = useExpandedLayout();
   const { canInstall, isInstalled, isSecureContext, promptInstall } = usePwaInstall();
+  const { updates, unreadIds, hasUnread, latestUpdate, markAllSeen } = useUpdateLog();
 
   const [selectedId, setSelectedId] = useState<number | null>(null);
   const [filters, setFilters] = useState<FilterState>(DEFAULT_FILTERS);
@@ -40,6 +45,7 @@ export function App() {
   const [listOpen, setListOpen] = useState(false);
   const [filterOpen, setFilterOpen] = useState(false);
   const [progressOpen, setProgressOpen] = useState(false);
+  const [updatesOpen, setUpdatesOpen] = useState(false);
 
   const filteredEncounters = useMemo(() => {
     return ENCOUNTERS.filter((e) => {
@@ -83,7 +89,7 @@ export function App() {
   }, [filters]);
 
   const selectedEncounter = selectedId !== null ? ENCOUNTERS_BY_ID.get(selectedId) ?? null : null;
-  const anySheetOpen = searchOpen || listOpen || filterOpen || progressOpen;
+  const anySheetOpen = searchOpen || listOpen || filterOpen || progressOpen || updatesOpen;
 
   const handleSelectPin = (id: number) => {
     setSelectedId(id);
@@ -107,79 +113,121 @@ export function App() {
 
       {/* Top HUD Pills (shifted clear of left side rail on unfolded Fold 7) */}
       <div
-        className={`fixed top-0 right-0 z-[1000] px-3 pt-safe pointer-events-none flex items-start justify-between gap-2 ${
+        className={`fixed top-0 right-0 z-[1000] px-3 pt-safe pointer-events-none flex flex-col gap-2 ${
           isExpandedLayout ? 'left-[410px]' : 'left-0'
         }`}
       >
-        <div className="pointer-events-auto flex flex-wrap items-center gap-1.5">
-          <button
-            type="button"
-            onClick={() =>
-              setFilters((f) => ({ ...f, hideCompleted: !f.hideCompleted }))
-            }
-            className={`h-9 px-3 rounded-full backdrop-blur-md border text-xs font-semibold flex items-center gap-1.5 shadow-lg transition active:scale-95 ${
-              filters.hideCompleted
-                ? 'bg-emerald-500/25 border-emerald-400/50 text-emerald-200'
-                : 'bg-[#0e1222]/88 border-white/15 text-slate-200'
-            }`}
-          >
-            {filters.hideCompleted ? (
-              <EyeOff className="w-3.5 h-3.5" />
-            ) : (
-              <Eye className="w-3.5 h-3.5" />
+        <div className="flex items-start justify-between gap-2">
+          <div className="pointer-events-auto flex flex-wrap items-center gap-1.5">
+            <button
+              type="button"
+              onClick={() =>
+                setFilters((f) => ({ ...f, hideCompleted: !f.hideCompleted }))
+              }
+              className={`h-9 px-3 rounded-full backdrop-blur-md border text-xs font-semibold flex items-center gap-1.5 shadow-lg transition active:scale-95 ${
+                filters.hideCompleted
+                  ? 'bg-emerald-500/25 border-emerald-400/50 text-emerald-200'
+                  : 'bg-[#0e1222]/88 border-white/15 text-slate-200'
+              }`}
+            >
+              {filters.hideCompleted ? (
+                <EyeOff className="w-3.5 h-3.5" />
+              ) : (
+                <Eye className="w-3.5 h-3.5" />
+              )}
+              <span>{filters.hideCompleted ? 'Hiding Done' : 'Hide Done'}</span>
+            </button>
+
+            {filters.timeFilter !== 'all' && (
+              <button
+                type="button"
+                onClick={() => setFilters((f) => ({ ...f, timeFilter: 'all' }))}
+                className="h-9 px-3 rounded-full bg-cyan-500/25 border border-cyan-400/50 text-cyan-200 backdrop-blur-md text-xs font-semibold flex items-center gap-1 shadow-lg"
+              >
+                <span>
+                  {TIME_META[filters.timeFilter].icon} {TIME_META[filters.timeFilter].label}
+                </span>
+                <X className="w-3.5 h-3.5" />
+              </button>
             )}
-            <span>{filters.hideCompleted ? 'Hiding Done' : 'Hide Done'}</span>
-          </button>
 
-          {filters.timeFilter !== 'all' && (
+            {filters.hideMissable && (
+              <button
+                type="button"
+                onClick={() => setFilters((f) => ({ ...f, hideMissable: false }))}
+                className="h-9 px-3 rounded-full bg-rose-500/25 border border-rose-400/50 text-rose-200 backdrop-blur-md text-xs font-semibold flex items-center gap-1 shadow-lg"
+              >
+                <span>No Missables</span>
+                <X className="w-3.5 h-3.5" />
+              </button>
+            )}
+
+            {canInstall && (
+              <button
+                type="button"
+                onClick={promptInstall}
+                className="h-9 px-3 rounded-full bg-gradient-to-r from-cyan-400 to-pink-500 text-slate-950 text-xs font-bold flex items-center gap-1.5 shadow-lg active:scale-95"
+              >
+                <Download className="w-3.5 h-3.5" />
+                <span>Install App</span>
+              </button>
+            )}
+          </div>
+
+          <div className="pointer-events-auto flex items-center gap-1.5 shrink-0">
             <button
               type="button"
-              onClick={() => setFilters((f) => ({ ...f, timeFilter: 'all' }))}
-              className="h-9 px-3 rounded-full bg-cyan-500/25 border border-cyan-400/50 text-cyan-200 backdrop-blur-md text-xs font-semibold flex items-center gap-1 shadow-lg"
+              onClick={() => setUpdatesOpen(true)}
+              title="Update log"
+              aria-label="Open update log"
+              className="relative w-9 h-9 rounded-full bg-[#0e1222]/88 backdrop-blur-md border border-white/15 text-slate-200 flex items-center justify-center shadow-lg active:scale-95"
             >
-              <span>
-                {TIME_META[filters.timeFilter].icon} {TIME_META[filters.timeFilter].label}
-              </span>
-              <X className="w-3.5 h-3.5" />
+              <Bell className="w-4 h-4 text-pink-400" />
+              {hasUnread && (
+                <span className="absolute -top-0.5 -right-0.5 w-3 h-3 rounded-full bg-cyan-400 ring-2 ring-[#0e1222] animate-pulse" />
+              )}
             </button>
-          )}
 
-          {filters.hideMissable && (
             <button
               type="button"
-              onClick={() => setFilters((f) => ({ ...f, hideMissable: false }))}
-              className="h-9 px-3 rounded-full bg-rose-500/25 border border-rose-400/50 text-rose-200 backdrop-blur-md text-xs font-semibold flex items-center gap-1 shadow-lg"
+              onClick={() => {
+                setSelectedId(null);
+                setResetSignal((n) => n + 1);
+              }}
+              title="Reset map view"
+              aria-label="Reset map view"
+              className="h-9 px-3 rounded-full bg-[#0e1222]/88 backdrop-blur-md border border-white/15 text-slate-200 text-xs font-semibold flex items-center gap-1.5 shadow-lg active:scale-95"
             >
-              <span>No Missables</span>
-              <X className="w-3.5 h-3.5" />
+              <Compass className="w-3.5 h-3.5 text-cyan-400" />
+              <span>Reset</span>
             </button>
-          )}
-
-          {canInstall && (
-            <button
-              type="button"
-              onClick={promptInstall}
-              className="h-9 px-3 rounded-full bg-gradient-to-r from-cyan-400 to-pink-500 text-slate-950 text-xs font-bold flex items-center gap-1.5 shadow-lg active:scale-95"
-            >
-              <Download className="w-3.5 h-3.5" />
-              <span>Install App</span>
-            </button>
-          )}
+          </div>
         </div>
 
-        <button
-          type="button"
-          onClick={() => {
-            setSelectedId(null);
-            setResetSignal((n) => n + 1);
-          }}
-          title="Reset map view"
-          aria-label="Reset map view"
-          className="pointer-events-auto h-9 px-3 rounded-full bg-[#0e1222]/88 backdrop-blur-md border border-white/15 text-slate-200 text-xs font-semibold flex items-center gap-1.5 shadow-lg shrink-0 active:scale-95"
-        >
-          <Compass className="w-3.5 h-3.5 text-cyan-400" />
-          <span>Reset</span>
-        </button>
+        {/* Non-intrusive What's New Notification Banner */}
+        {hasUnread && latestUpdate && !selectedEncounter && !anySheetOpen && (
+          <div className="pointer-events-auto self-start max-w-full rounded-2xl bg-[#0e1222]/92 backdrop-blur-xl border border-cyan-400/45 shadow-xl pl-3 pr-1.5 py-1.5 flex items-center gap-2">
+            <button
+              type="button"
+              onClick={() => setUpdatesOpen(true)}
+              className="flex items-center gap-2 text-left min-w-0"
+            >
+              <Sparkles className="w-3.5 h-3.5 text-pink-400 shrink-0" />
+              <span className="text-xs font-semibold text-white truncate">
+                New Update{latestUpdate.addedPinIds.length > 0 ? ` (+${latestUpdate.addedPinIds.length} pins)` : ''}:{' '}
+                <span className="text-cyan-300 underline decoration-cyan-400/50">View Log</span>
+              </span>
+            </button>
+            <button
+              type="button"
+              onClick={markAllSeen}
+              aria-label="Dismiss update notification"
+              className="w-6 h-6 rounded-full hover:bg-white/10 flex items-center justify-center text-slate-400 hover:text-white shrink-0"
+            >
+              <X className="w-3.5 h-3.5" />
+            </button>
+          </div>
+        )}
       </div>
 
       {/* Right-Edge Floating Map Controls (+ / - / Compact Pins) */}
@@ -322,6 +370,17 @@ export function App() {
         onImport={importProgress}
         onReset={resetProgress}
         onClose={() => setProgressOpen(false)}
+      />
+
+      <UpdateLogSheet
+        open={updatesOpen}
+        updates={updates}
+        unreadIds={unreadIds}
+        completedIds={completedIds}
+        isExpandedLayout={isExpandedLayout}
+        onMarkSeen={markAllSeen}
+        onSelectPin={handleSelectPin}
+        onClose={() => setUpdatesOpen(false)}
       />
     </div>
   );

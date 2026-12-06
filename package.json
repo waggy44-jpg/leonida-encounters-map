@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
-    "preview": "vite preview --host 0.0.0.0 --port 5173"
+    "preview": "vite preview --host 0.0.0.0 --port 5173",
+    "deploy": "node scripts/deploy-pages.mjs"
   },
   "dependencies": {
     "leaflet": "^1.9.4",
