@@ -5,7 +5,7 @@ import path from 'node:path';
 const ENCOUNTERS_PATH = path.resolve('src/data/encounters.json');
 const RAW_PATH = path.resolve('raw-assets/extracted/Leonida_Map_Poster_Printable.jpg');
 const META_PATH = path.resolve('src/data/mapMeta.json');
-const OUT_IMG = path.resolve('C:/Users/Chris/.gemini/antigravity/brain/7205f177-c16e-474d-b2e3-8f47616709b8/scratch/pins-verification.jpg');
+const OUT_IMG = path.resolve('raw-assets/pins-verification.jpg');
 
 const encounters = JSON.parse(await fs.readFile(ENCOUNTERS_PATH, 'utf8'));
 const meta = JSON.parse(await fs.readFile(META_PATH, 'utf8'));
