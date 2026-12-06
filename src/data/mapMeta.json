@@ -1,0 +1,14 @@
+{
+  "width": 5559,
+  "height": 7683,
+  "upscaledWidth": 11118,
+  "upscaledHeight": 15366,
+  "tileSize": 256,
+  "pixelTileSize": 512,
+  "maxZoom": 5,
+  "scaleAtMax": 32,
+  "coordScale": 1000,
+  "oceanColor": "#06b1cc",
+  "crsHeight": 240.09375,
+  "crsWidth": 173.71875
+}
