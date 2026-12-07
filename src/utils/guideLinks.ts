@@ -4,46 +4,19 @@ export interface GuideLink {
   label: string;
   source: string;
   url: string;
-  isDirect: boolean;
+  isDirect: true;
 }
 
 export interface GuideLinkSet {
   written: GuideLink | null;
-  video: GuideLink;
+  video: GuideLink | null;
 }
 
-/**
- * Builds a clean, encounter-specific search query from an Encounter's metadata.
- */
-export function buildGuideQuery(enc: Encounter): string {
-  if (enc.guideQuery && enc.guideQuery.trim()) {
-    return enc.guideQuery.trim();
-  }
-
-  let cleanTitle = enc.title
-    .replace(/\b(?:Part|Spawn)\s+\d+\s*:\s*/gi, '')
-    .replace(/\s*—\s*/g, ' ')
-    .replace(/\([^)]*\)/g, '')
-    .replace(/\s+/g, ' ')
-    .trim();
-
-  if (enc.strandName && !cleanTitle.toLowerCase().includes(enc.strandName.toLowerCase())) {
-    cleanTitle = `${enc.strandName} ${cleanTitle}`;
-  }
-
-  return `GTA 6 ${cleanTitle}`;
-}
+const DIRECT_YOUTUBE_RE = /^https:\/\/(?:www\.youtube\.com\/watch\?v=|youtu\.be\/)[\w-]+/;
 
 export function getGuideLinksForEncounter(enc: Encounter): GuideLinkSet {
-  const query = buildGuideQuery(enc);
-  const encodedGuideQuery = encodeURIComponent(`${query} guide`);
-
   const hasDirectWritten = Boolean(enc.guideUrl && enc.guideUrl.startsWith('https://'));
-  const hasDirectVideo = Boolean(
-    enc.videoUrl &&
-      (enc.videoUrl.startsWith('https://www.youtube.com/') ||
-        enc.videoUrl.startsWith('https://youtu.be/'))
-  );
+  const hasDirectVideo = Boolean(enc.videoUrl && DIRECT_YOUTUBE_RE.test(enc.videoUrl));
 
   return {
     written: hasDirectWritten
@@ -61,11 +34,6 @@ export function getGuideLinksForEncounter(enc: Encounter): GuideLinkSet {
           url: enc.videoUrl!,
           isDirect: true,
         }
-      : {
-          label: 'YouTube Video Guide',
-          source: 'YouTube',
-          url: `https://www.youtube.com/results?search_query=${encodedGuideQuery}`,
-          isDirect: false,
-        },
+      : null,
   };
 }

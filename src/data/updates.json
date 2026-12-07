@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-12-07-v5",
+    "date": "2026-12-07",
+    "title": "Direct YouTube Video Links & Expanded Written Guides",
+    "summary": "Replaced all search-query links with direct verified video URLs so YouTube links open straight to the exact video guide, and added 17 more direct written guides.",
+    "addedPinIds": [],
+    "highlights": [
+      "All 21 YouTube-guided encounters now link directly to verified watch?v= videos (opens straight to the video in the YouTube app)",
+      "Expanded direct written guides from 50 to 67 pins with verified Dexerto, IGN, Eurogamer, ViceGG, and GTA6ProGuide walkthroughs",
+      "Every pin panel (#1–#88) now points directly to either a verified written guide or a verified YouTube video"
+    ]
+  },
+  {
     "id": "2026-12-07-v4",
     "date": "2026-12-07",
     "title": "Encounter Guides & YouTube Links on Every Pin",

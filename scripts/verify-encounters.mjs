@@ -10,9 +10,11 @@ const OUT_IMG = path.resolve('raw-assets/pins-verification.jpg');
 const encounters = JSON.parse(await fs.readFile(ENCOUNTERS_PATH, 'utf8'));
 const meta = JSON.parse(await fs.readFile(META_PATH, 'utf8'));
 
+const DIRECT_YOUTUBE_RE = /^https:\/\/(?:www\.youtube\.com\/watch\?v=|youtu\.be\/)[\w-]+/;
+
 let errors = 0;
 let writtenGuides = 0;
-let youtubeOnlyPins = 0;
+let directVideos = 0;
 const byId = new Map();
 for (let i = 0; i < encounters.length; i++) {
   const e = encounters[i];
@@ -30,6 +32,10 @@ for (let i = 0; i < encounters.length; i++) {
     console.error(`Missing followUpNote on #${e.id}`);
     errors++;
   }
+  if (!e.guideUrl && !e.videoUrl) {
+    console.error(`Missing direct guideUrl or videoUrl on #${e.id}`);
+    errors++;
+  }
   if (e.guideUrl !== undefined) {
     if (typeof e.guideUrl !== 'string' || !e.guideUrl.startsWith('https://')) {
       console.error(`Invalid guideUrl on #${e.id}: ${e.guideUrl}`);
@@ -40,17 +46,18 @@ for (let i = 0; i < encounters.length; i++) {
       errors++;
     }
     writtenGuides++;
-  } else {
-    youtubeOnlyPins++;
   }
   if (e.videoUrl !== undefined) {
-    if (
-      typeof e.videoUrl !== 'string' ||
-      (!e.videoUrl.startsWith('https://www.youtube.com/') &&
-        !e.videoUrl.startsWith('https://youtu.be/'))
-    ) {
-      console.error(`Invalid videoUrl on #${e.id}: ${e.videoUrl}`);
+    if (typeof e.videoUrl !== 'string' || !DIRECT_YOUTUBE_RE.test(e.videoUrl)) {
+      console.error(`Invalid direct videoUrl on #${e.id}: ${e.videoUrl}`);
       errors++;
+    }
+    if (typeof e.videoLabel !== 'string' || !e.videoLabel.trim()) {
+      console.error(`Missing videoLabel for videoUrl on #${e.id}`);
+      errors++;
+    }
+    if (!e.guideUrl) {
+      directVideos++;
     }
   }
 }
@@ -73,7 +80,7 @@ for (const e of encounters) {
 }
 
 console.log(`Validated ${encounters.length} encounters. Errors: ${errors}`);
-console.log(`Direct written guides: ${writtenGuides}, YouTube-only pins: ${youtubeOnlyPins}`);
+console.log(`Direct written guides: ${writtenGuides}, Direct YouTube videos: ${directVideos}`);
 if (errors > 0) process.exit(1);
 
 // Render pins onto trimmed map for visual inspection

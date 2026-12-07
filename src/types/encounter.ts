@@ -49,14 +49,12 @@ export interface Encounter {
   isCoreTrophyStrand?: boolean;
   /** Optional verified direct written walkthrough URL */
   guideUrl?: string;
-  /** Short source label for direct written guide (e.g. "PowerPyx", "GTABase") */
+  /** Short source label for direct written guide (e.g. "PowerPyx", "GTABase", "Dexerto") */
   guideLabel?: string;
-  /** Optional verified direct YouTube video URL */
+  /** Optional verified direct YouTube video URL (watch?v=... or youtu.be/...) */
   videoUrl?: string;
-  /** Optional custom label for direct YouTube video guide */
+  /** Optional custom label for direct YouTube video guide (e.g. "YouTube Guide · Postmode") */
   videoLabel?: string;
-  /** Optional custom search phrase for tailored YouTube walkthrough links */
-  guideQuery?: string;
 }
 
 export interface MapMeta {

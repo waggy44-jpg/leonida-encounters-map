@@ -354,51 +354,55 @@ export function PinDetailSheet({
               )}
             </section>
 
-            <section className="rounded-2xl bg-white/[0.04] border border-white/10 p-3.5">
-              <div className="flex items-center justify-between gap-2 mb-2.5">
-                <h3 className="text-xs font-bold uppercase tracking-wider text-amber-300 flex items-center gap-1.5">
-                  {guideLinks.written ? (
-                    <BookOpen className="w-3.5 h-3.5" />
-                  ) : (
-                    <PlayCircle className="w-3.5 h-3.5" />
-                  )}
-                  Encounter Guide
-                </h3>
-                <span className="text-[10px] text-slate-400">
-                  External · May contain spoilers
-                </span>
-              </div>
-
-              <div className="space-y-2">
-                {guideLinks.written && (
-                  <a
-                    href={guideLinks.written.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="min-h-[44px] w-full px-3.5 py-2.5 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-400/35 text-xs font-semibold text-cyan-200 flex items-center justify-between gap-2 transition active:scale-[0.99]"
-                  >
-                    <span className="flex items-center gap-2 min-w-0">
-                      <BookOpen className="w-4 h-4 shrink-0" />
-                      <span className="truncate">{guideLinks.written.label}</span>
-                    </span>
-                    <ExternalLink className="w-3.5 h-3.5 shrink-0 opacity-80" />
-                  </a>
-                )}
-
-                <a
-                  href={guideLinks.video.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="min-h-[44px] w-full px-3.5 py-2.5 rounded-xl bg-rose-500/15 hover:bg-rose-500/25 border border-rose-400/35 text-xs font-semibold text-rose-200 flex items-center justify-between gap-2 transition active:scale-[0.99]"
-                >
-                  <span className="flex items-center gap-2 min-w-0">
-                    <PlayCircle className="w-4 h-4 shrink-0" />
-                    <span className="truncate">{guideLinks.video.label}</span>
+            {(guideLinks.written || guideLinks.video) && (
+              <section className="rounded-2xl bg-white/[0.04] border border-white/10 p-3.5">
+                <div className="flex items-center justify-between gap-2 mb-2.5">
+                  <h3 className="text-xs font-bold uppercase tracking-wider text-amber-300 flex items-center gap-1.5">
+                    {guideLinks.written ? (
+                      <BookOpen className="w-3.5 h-3.5" />
+                    ) : (
+                      <PlayCircle className="w-3.5 h-3.5" />
+                    )}
+                    Encounter Guide
+                  </h3>
+                  <span className="text-[10px] text-slate-400">
+                    External · May contain spoilers
                   </span>
-                  <ExternalLink className="w-3.5 h-3.5 shrink-0 opacity-80" />
-                </a>
-              </div>
-            </section>
+                </div>
+
+                <div className="space-y-2">
+                  {guideLinks.written && (
+                    <a
+                      href={guideLinks.written.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="min-h-[44px] w-full px-3.5 py-2.5 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-400/35 text-xs font-semibold text-cyan-200 flex items-center justify-between gap-2 transition active:scale-[0.99]"
+                    >
+                      <span className="flex items-center gap-2 min-w-0">
+                        <BookOpen className="w-4 h-4 shrink-0" />
+                        <span className="truncate">{guideLinks.written.label}</span>
+                      </span>
+                      <ExternalLink className="w-3.5 h-3.5 shrink-0 opacity-80" />
+                    </a>
+                  )}
+
+                  {guideLinks.video && (
+                    <a
+                      href={guideLinks.video.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="min-h-[44px] w-full px-3.5 py-2.5 rounded-xl bg-rose-500/15 hover:bg-rose-500/25 border border-rose-400/35 text-xs font-semibold text-rose-200 flex items-center justify-between gap-2 transition active:scale-[0.99]"
+                    >
+                      <span className="flex items-center gap-2 min-w-0">
+                        <PlayCircle className="w-4 h-4 shrink-0" />
+                        <span className="truncate">{guideLinks.video.label}</span>
+                      </span>
+                      <ExternalLink className="w-3.5 h-3.5 shrink-0 opacity-80" />
+                    </a>
+                  )}
+                </div>
+              </section>
+            )}
           </div>
         </div>
       </div>
