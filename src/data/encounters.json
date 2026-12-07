@@ -9,8 +9,8 @@
     "region": "Hamlet / Pelican Valley",
     "landmark": "Skeeter's Bar noticeboard",
     "coords": [
-      554,
-      686
+      563,
+      708
     ],
     "timeOfDay": "night",
     "timeLabel": "Night · Dusk–04:00",
@@ -39,8 +39,8 @@
     "region": "Grassrivers / Pelican Valley",
     "landmark": "Pelican Valley marsh trail",
     "coords": [
-      504,
-      724
+      520,
+      738
     ],
     "timeOfDay": "night",
     "timeLabel": "Night · 22:00–04:00",
@@ -99,8 +99,8 @@
     "region": "Kelly County",
     "landmark": "Starlet Motel noticeboard (Route 628)",
     "coords": [
-      366,
-      392
+      380,
+      372
     ],
     "timeOfDay": "day",
     "timeLabel": "Daytime recommended",
@@ -129,8 +129,8 @@
     "region": "Kelly County",
     "landmark": "McKittrick Farm (North of Starlet Motel)",
     "coords": [
-      416,
-      366
+      486,
+      326
     ],
     "timeOfDay": "day",
     "timeLabel": "Daytime recommended",
@@ -160,8 +160,8 @@
     "region": "Kelly County",
     "landmark": "Kelly County / Leonard border airstrip",
     "coords": [
-      434,
-      352
+      490,
+      329.5
     ],
     "timeOfDay": "day",
     "timeLabel": "Daytime · After follow-up text",
@@ -188,8 +188,8 @@
     "region": "Vice City (Salton)",
     "landmark": "Salton / El Rincón Notorio area",
     "coords": [
-      620,
-      536
+      625,
+      534
     ],
     "timeOfDay": "evening",
     "timeLabel": "Evening & Night",
@@ -217,8 +217,8 @@
     "region": "Vice City (Little Cuba)",
     "landmark": "El Rincón Notorio restaurant",
     "coords": [
-      650,
-      526
+      666,
+      533
     ],
     "timeOfDay": "night",
     "timeLabel": "Evening & Night",
@@ -247,8 +247,8 @@
     "region": "Vice City (Downtown / Salton)",
     "landmark": "Downtown Vice City meetup",
     "coords": [
-      684,
-      532
+      695,
+      538
     ],
     "timeOfDay": "night",
     "timeLabel": "Evening & Night · Time-limited",
@@ -279,8 +279,8 @@
     "region": "Vice City (Little Cuba)",
     "landmark": "Little Cuba meetup spot",
     "coords": [
-      660,
-      533
+      656,
+      528
     ],
     "timeOfDay": "evening",
     "timeLabel": "Evening & Night",
@@ -307,8 +307,8 @@
     "region": "Mariana County",
     "landmark": "Southpoint Airfield",
     "coords": [
-      546,
-      738
+      555,
+      748.5
     ],
     "timeOfDay": "day",
     "timeLabel": "Daytime",
@@ -336,8 +336,8 @@
     "region": "Mariana County",
     "landmark": "Southpoint Airfield",
     "coords": [
-      553,
-      742
+      555,
+      755.5
     ],
     "timeOfDay": "day",
     "timeLabel": "Daytime",
@@ -366,8 +366,8 @@
     "region": "Kelly County",
     "landmark": "Wild Hog Airfield & drop-off strips",
     "coords": [
-      248,
-      372
+      260,
+      368
     ],
     "timeOfDay": "day",
     "timeLabel": "Daytime",
@@ -394,8 +394,8 @@
     "region": "Mariana County (Watson Bay)",
     "landmark": "Public restroom wall poster",
     "coords": [
-      422,
-      704
+      402,
+      701
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
@@ -424,8 +424,8 @@
     "region": "Vice City (Tequesta)",
     "landmark": "Frank's Waffles",
     "coords": [
-      676,
-      594
+      668,
+      593
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
@@ -452,8 +452,8 @@
     "region": "North Leonard County",
     "landmark": "Freddie's Compound (North shore of Lake Leonida)",
     "coords": [
-      594,
-      244
+      596,
+      246
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
@@ -481,8 +481,8 @@
     "region": "North Leonard County",
     "landmark": "Freddie's Compound (Water Tower side)",
     "coords": [
-      602,
-      248
+      600,
+      249
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime · After follow-up delay",
@@ -509,8 +509,8 @@
     "region": "Port Gellhorn",
     "landmark": "Quonset hut NE of Moses Auto Repair",
     "coords": [
-      292,
-      358
+      314,
+      355
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
@@ -539,8 +539,8 @@
     "region": "Lummox County",
     "landmark": "Abandoned mine near Dawson Dam / Kalaga Reservoir",
     "coords": [
-      520,
-      224
+      544,
+      206
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime · After Pin #18",
@@ -570,7 +570,7 @@
     "landmark": "Park at southern end of Ocean Beach",
     "coords": [
       862,
-      542
+      560
     ],
     "timeOfDay": "day",
     "timeLabel": "Daytime",
@@ -598,8 +598,8 @@
     "region": "Vice Beach (Ocean Beach)",
     "landmark": "Ocean Beach Strip",
     "coords": [
-      854,
-      520
+      870,
+      526
     ],
     "timeOfDay": "day",
     "timeLabel": "Daytime · After text",
@@ -628,8 +628,8 @@
     "region": "Vice Beach (Washington Beach)",
     "landmark": "Vice Beach / Washington Beach",
     "coords": [
-      858,
-      466
+      872,
+      462
     ],
     "timeOfDay": "day",
     "timeLabel": "Daytime · After text",
@@ -658,8 +658,8 @@
     "region": "Vice Beach (Starfish Island)",
     "landmark": "Starfish Island / Vice Beach venue",
     "coords": [
-      782,
-      514
+      786,
+      512
     ],
     "timeOfDay": "evening",
     "timeLabel": "Daytime / Evening",
@@ -687,7 +687,7 @@
     "landmark": "North Kelly / Mount Kalaga border",
     "coords": [
       468,
-      264
+      266
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
@@ -715,8 +715,8 @@
     "region": "Lummox County",
     "landmark": "Mount Kalaga National Park",
     "coords": [
-      488,
-      224
+      490,
+      220
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
@@ -743,8 +743,8 @@
     "region": "Kelly County",
     "landmark": "Thrillbilly Mud Club",
     "coords": [
-      465,
-      310
+      479,
+      300
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
@@ -772,8 +772,8 @@
     "region": "Kelly County",
     "landmark": "Frogswater / Mud Club trails",
     "coords": [
-      442,
-      336
+      452,
+      320
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime · After text",
@@ -802,7 +802,7 @@
     "region": "Leonard County (Waning Sands)",
     "landmark": "Evergreen Mall of Waning Sands",
     "coords": [
-      742,
+      718,
       340
     ],
     "timeOfDay": "anytime",
@@ -830,8 +830,8 @@
     "region": "Leonard County (Belville)",
     "landmark": "Cellerica campus, Belville",
     "coords": [
-      660,
-      402
+      650,
+      405
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
@@ -857,8 +857,8 @@
     "region": "Port Gellhorn",
     "landmark": "Moses Auto Repair",
     "coords": [
-      284,
-      366
+      305.5,
+      360
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
@@ -886,8 +886,8 @@
     "region": "Port Gellhorn",
     "landmark": "Moses Auto Repair",
     "coords": [
-      290,
-      369
+      310,
+      363.5
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime · After 6 deliveries",
@@ -914,8 +914,8 @@
     "region": "Vice City (Little Cuba)",
     "landmark": "Yasmani's vape & smoke shop",
     "coords": [
-      656,
-      524
+      658,
+      522
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
@@ -941,8 +941,8 @@
     "region": "Vice City (Crosstown)",
     "landmark": "Crosstown / Rockridge border",
     "coords": [
-      676,
-      494
+      690,
+      470
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
@@ -968,8 +968,8 @@
     "region": "Vice City (Downtown)",
     "landmark": "IAA Friends of Freedom memorial wall",
     "coords": [
-      702,
-      528
+      698,
+      542
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
@@ -997,8 +997,8 @@
     "region": "Vice City (Gloriana Key)",
     "landmark": "Vice City Oceanarium",
     "coords": [
-      742,
-      612
+      755.5,
+      623
     ],
     "timeOfDay": "day",
     "timeLabel": "Daytime",
@@ -1024,8 +1024,8 @@
     "region": "Leonida Keys (Key Lento)",
     "landmark": "Kenton's shop in Key Lento",
     "coords": [
-      562,
-      842
+      568,
+      838
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime · Restores Ch.3+/Endgame",
@@ -1051,8 +1051,8 @@
     "region": "Leonida Keys (Key Lento)",
     "landmark": "Key Lento neighborhood",
     "coords": [
-      574,
-      832
+      576,
+      822
     ],
     "timeOfDay": "day",
     "timeLabel": "Daytime · Chapter 1 Only",
@@ -1077,8 +1077,8 @@
     "region": "Ambrosia",
     "landmark": "Ambrosia outskirts backroad",
     "coords": [
-      548,
-      354
+      568,
+      272
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
@@ -1100,8 +1100,8 @@
     "region": "Kelly County",
     "landmark": "Frogswater backroads",
     "coords": [
-      434,
-      342
+      436,
+      338
     ],
     "timeOfDay": "day",
     "timeLabel": "Daytime / Afternoon",
@@ -1126,8 +1126,8 @@
     "region": "Kelly County",
     "landmark": "NW of Starlet Motel (Butternut Rd & US-183 / E of SR-73)",
     "coords": [
-      345,
-      376
+      368,
+      362
     ],
     "timeOfDay": "late-night",
     "timeLabel": "Late Night · 23:00–04:00",
@@ -1152,7 +1152,7 @@
     "region": "Port Gellhorn",
     "landmark": "Port Gellhorn residential streets",
     "coords": [
-      278,
+      300,
       352
     ],
     "timeOfDay": "late-night",
@@ -1175,8 +1175,8 @@
     "region": "Vice City (Bayside)",
     "landmark": "Bayside ground-floor courtyard",
     "coords": [
-      712,
-      466
+      714,
+      474
     ],
     "timeOfDay": "day",
     "timeLabel": "Daytime / Evening",
@@ -1198,8 +1198,8 @@
     "region": "Vice City (Bayside)",
     "landmark": "Lombank branch, Bayside",
     "coords": [
-      720,
-      474
+      724,
+      456
     ],
     "timeOfDay": "day",
     "timeLabel": "Daytime",
@@ -1222,7 +1222,7 @@
     "landmark": "Crosstown residential block",
     "coords": [
       692,
-      493
+      494
     ],
     "timeOfDay": "day",
     "timeLabel": "Daytime / Evening",
@@ -1244,8 +1244,8 @@
     "region": "Vice City (Downtown / Canals)",
     "landmark": "Storm drain grate near canal edge",
     "coords": [
-      704,
-      536
+      708,
+      535
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime · On foot",
@@ -1267,8 +1267,8 @@
     "region": "Vice City (Little Cuba)",
     "landmark": "Local pawn shop storefront",
     "coords": [
-      648,
-      535
+      666,
+      522.5
     ],
     "timeOfDay": "day",
     "timeLabel": "Daytime",
@@ -1291,7 +1291,7 @@
     "landmark": "Peacock Bay coastal road",
     "coords": [
       666,
-      642
+      640
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime · Listen for sirens",
@@ -1313,8 +1313,8 @@
     "region": "Vice Beach Offshore",
     "landmark": "Deep ocean east of Vice Beach / Catalan Bay",
     "coords": [
-      896,
-      560
+      908,
+      540
     ],
     "timeOfDay": "day",
     "timeLabel": "Daytime · Swim solo offshore",
@@ -1336,8 +1336,8 @@
     "region": "Mariana County (Hamlet South)",
     "landmark": "Old Fort Road Bridge / Swamp border",
     "coords": [
-      540,
-      710
+      538,
+      725
     ],
     "timeOfDay": "night",
     "timeLabel": "Night",
@@ -1359,8 +1359,8 @@
     "region": "Mariana County (Grassrivers)",
     "landmark": "Grassrivers wetlands",
     "coords": [
-      450,
-      668
+      452,
+      686
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
@@ -1383,7 +1383,7 @@
     "landmark": "US-1A Rest Stop bathroom",
     "coords": [
       676,
-      754
+      748
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime · Scan with WAiNK",
@@ -1405,8 +1405,8 @@
     "region": "Leonida Keys (Abismo Key)",
     "landmark": "Abismo Key off-road trail",
     "coords": [
-      446,
-      898
+      448,
+      888
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
@@ -1428,8 +1428,8 @@
     "region": "Vice City (Crosstown)",
     "landmark": "Marbelle Hotel (south/beside Pizza Pete)",
     "coords": [
-      696,
-      486
+      702,
+      503.5
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
@@ -1455,8 +1455,8 @@
     "region": "Lummox County",
     "landmark": "Backroads north of Dawson Dam / Kalaga Reservoir",
     "coords": [
-      510,
-      212
+      536,
+      188
     ],
     "timeOfDay": "late-night",
     "timeLabel": "Late Night · 23:30–03:00",
@@ -1485,7 +1485,7 @@
     "landmark": "Sassafras Road (SR-45), SW Lummox County",
     "coords": [
       378,
-      234
+      236
     ],
     "timeOfDay": "late-night",
     "timeLabel": "Late Night · 23:30–03:00",
@@ -1513,8 +1513,8 @@
     "region": "Lummox County",
     "landmark": "Bridge near MacAlister Gold Mine",
     "coords": [
-      465,
-      165
+      455,
+      152
     ],
     "timeOfDay": "late-night",
     "timeLabel": "Late Night · 23:30–03:00",
@@ -1537,8 +1537,8 @@
     "region": "Vice Beach (Ocean Beach)",
     "landmark": "Haymarket Building reception",
     "coords": [
-      858,
-      532
+      838.5,
+      512
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
@@ -1560,8 +1560,8 @@
     "region": "Mariana County (Capri)",
     "landmark": "NW corner of Tortoise Lake, Capri",
     "coords": [
-      298,
-      520
+      294.5,
+      517.5
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
@@ -1588,7 +1588,7 @@
     "landmark": "Grayson town streets",
     "coords": [
       368,
-      206
+      210
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
@@ -1615,8 +1615,8 @@
     "region": "Lummox County (Grayson South)",
     "landmark": "Benson Real Estate Office → Pet Cemetery",
     "coords": [
-      355,
-      224
+      364,
+      220
     ],
     "timeOfDay": "night",
     "timeLabel": "Night · After Pin #59",
@@ -1642,8 +1642,8 @@
     "region": "Leonard County (Little Hardin Island)",
     "landmark": "St. Lucia Lighthouse, north tip",
     "coords": [
-      786,
-      232
+      782,
+      223.5
     ],
     "timeOfDay": "late-night",
     "timeLabel": "Late Night · 00:00–01:00",
@@ -1671,8 +1671,8 @@
     "region": "Millport Basin (Off Little Hardin)",
     "landmark": "Dock waters & Lighthouse top",
     "coords": [
-      798,
-      218
+      795,
+      224
     ],
     "timeOfDay": "late-night",
     "timeLabel": "Late Night · 01:00–01:45",
@@ -1699,8 +1699,8 @@
     "region": "Leonida Keys (Key Lento)",
     "landmark": "Badger R&D concrete radio tower",
     "coords": [
-      570,
-      848
+      564,
+      845
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
@@ -1728,8 +1728,8 @@
     "region": "South Vice-Dale",
     "landmark": "T.H. Power Station (Reactor 2)",
     "coords": [
-      626,
-      704
+      632,
+      718
     ],
     "timeOfDay": "night",
     "timeLabel": "Night · 19:00–06:00",
@@ -1756,8 +1756,8 @@
     "region": "Lummox County",
     "landmark": "Abandoned mine north of Kalaga Reservoir",
     "coords": [
-      528,
-      216
+      548,
+      201
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime · Days after Pin #19",
@@ -1785,7 +1785,7 @@
     "region": "Mariana County (Pelican Valley)",
     "landmark": "Swamps south of Hamlet",
     "coords": [
-      528,
+      560,
       728
     ],
     "timeOfDay": "late-night",
@@ -1813,8 +1813,8 @@
     "region": "Vice City (La Perle / Bayside)",
     "landmark": "Suburban parking lots (e.g. Aline's Vintage)",
     "coords": [
-      664,
-      478
+      685.5,
+      467.5
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
@@ -1841,8 +1841,8 @@
     "region": "Lummox County (Hyde Island)",
     "landmark": "Hyde Island (North of Moreau River)",
     "coords": [
-      568,
-      102
+      570,
+      105
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
@@ -1865,8 +1865,8 @@
     "region": "Vice City (Downtown / Crosstown)",
     "landmark": "Mirimar Drive",
     "coords": [
-      684,
-      514
+      688,
+      505
     ],
     "timeOfDay": "night",
     "timeLabel": "Night · Chapter 3+",
@@ -1888,8 +1888,8 @@
     "region": "Vice City (Downtown)",
     "landmark": "NE 3rd Street",
     "coords": [
-      696,
-      522
+      698,
+      524
     ],
     "timeOfDay": "day",
     "timeLabel": "Daytime",
@@ -1911,8 +1911,8 @@
     "region": "Vice City (Peacock Bay)",
     "landmark": "Highway shoulder near Peacock Bay",
     "coords": [
-      648,
-      660
+      652,
+      646
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
@@ -1957,8 +1957,8 @@
     "region": "Vice City (La Perle)",
     "landmark": "La Perle storefront strip",
     "coords": [
-      674,
-      462
+      689.5,
+      459
     ],
     "timeOfDay": "night",
     "timeLabel": "Night",
@@ -1980,8 +1980,8 @@
     "region": "Vice City (Causeways)",
     "landmark": "Downtown & Starfish Island Causeway",
     "coords": [
-      748,
-      528
+      752,
+      535
     ],
     "timeOfDay": "day",
     "timeLabel": "Daytime",
@@ -2003,8 +2003,8 @@
     "region": "Mariana County (Hamlet NW)",
     "landmark": "Wooded trail NW of Hamlet",
     "coords": [
-      526,
-      672
+      516,
+      684
     ],
     "timeOfDay": "day",
     "timeLabel": "Daytime",
@@ -2026,8 +2026,8 @@
     "region": "Leonida Keys (Key Lento)",
     "landmark": "Key Lento harbor piers",
     "coords": [
-      584,
-      826
+      583,
+      814.5
     ],
     "timeOfDay": "day",
     "timeLabel": "Daytime / Evening",
@@ -2052,8 +2052,8 @@
     "region": "Vice City (Balsero)",
     "landmark": "Leonida Auto World, Balsero",
     "coords": [
-      592,
-      514
+      598,
+      512
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime · Chapter 3+",
@@ -2082,8 +2082,8 @@
     "region": "Lummox County (Millport)",
     "landmark": "Millport export docks",
     "coords": [
-      694,
-      236
+      688,
+      224
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime · Chapter 3+ Finale",
@@ -2107,8 +2107,8 @@
     "region": "Port Gellhorn",
     "landmark": "Corner house off Gellhorn Ave (N of Stash House)",
     "coords": [
-      278,
-      336
+      303,
+      326
     ],
     "timeOfDay": "late-night",
     "timeLabel": "Late Night · 22:00–04:00",
@@ -2131,8 +2131,8 @@
     "region": "Lummox County",
     "landmark": "East/SE shore of Lake Tallaloko (N of Millport)",
     "coords": [
-      644,
-      196
+      643,
+      195
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
@@ -2155,8 +2155,8 @@
     "region": "Vice Beach (Ocean Beach)",
     "landmark": "Sunlite Motel, Shore Drive (opposite Sandy Muscles Gym)",
     "coords": [
-      848,
-      532
+      856,
+      534
     ],
     "timeOfDay": "day",
     "timeLabel": "Midday · 12:00–13:00",
@@ -2179,7 +2179,7 @@
     "region": "Mariana County (Capri)",
     "landmark": "Beacon Circle (near Bean Machine & Living Statue)",
     "coords": [
-      276,
+      274,
       536
     ],
     "timeOfDay": "anytime",
@@ -2205,8 +2205,8 @@
     "region": "Kelly County (Port Gellhorn East)",
     "landmark": "Woods SE of Gellhorn Roadhouse (near I-404 roadworks)",
     "coords": [
-      328,
-      388
+      345,
+      366
     ],
     "timeOfDay": "day",
     "timeLabel": "Daytime · Listen for gunfire",
@@ -2228,8 +2228,8 @@
     "region": "Leonida Keys (Shoeless Keys)",
     "landmark": "Western Shoeless Keys sandy islet (NW of Key Lento)",
     "coords": [
-      586,
-      756
+      587,
+      761
     ],
     "timeOfDay": "day",
     "timeLabel": "Daytime",
@@ -2251,8 +2251,8 @@
     "region": "Mariana County (Belpoint Island)",
     "landmark": "Northern dock shack, Belpoint Island",
     "coords": [
-      164,
-      550
+      158.5,
+      512
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
@@ -2274,8 +2274,8 @@
     "region": "Mariana County (Grassrivers)",
     "landmark": "Mill Station Radar Base (N of Watson Bay)",
     "coords": [
-      434,
-      686
+      397.5,
+      655.5
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
@@ -2300,8 +2300,8 @@
     "region": "Leonard County (Sharktooth Island)",
     "landmark": "Sharktooth Island sandbar (N of Waning Sands)",
     "coords": [
-      758,
-      272
+      768,
+      267.5
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime · Chapter 3+",
@@ -2330,7 +2330,7 @@
     "landmark": "Woods south of SR-82 near Big Pine",
     "coords": [
       396,
-      642
+      634
     ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime · After Pin #87",

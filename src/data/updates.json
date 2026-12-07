@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-12-07-v6",
+    "date": "2026-12-07",
+    "title": "Street-Level Pin Location Calibration",
+    "summary": "Calibrated all 88 encounter pins to decimal street- and landmark-level coordinates across the 5,559×7,683 Leonida Atlas.",
+    "addedPinIds": [],
+    "highlights": [
+      "Re-aligned Vice City & Vice Beach pins to exact districts and blocks (Marbelle Hotel #53, Haymarket Building #57, Bayside #42/#43, La Perle #33/#67, Vice City Oceanarium #35, Ocean Beach Park #20)",
+      "Fixed shoreline and airfield pins onto exact land features (Circles of Hell #79, Port Gellhorn streets #18/#30/#31/#41, Wild Hog #13 & Southpoint Airfield #11/#12, Mill Station Radar Base #86, Sharktooth Island #87, St. Lucia Lighthouse #61)",
+      "Refined Kelly, Lummox, Leonard, and Keys locations (McKittrick Farm #5/#6, Prepper Bunker #38, Kalaga Dam #19/#65, Evergreen Mall #28, Cellerica #29, Key Lento docks #76)"
+    ]
+  },
+  {
     "id": "2026-12-07-v5",
     "date": "2026-12-07",
     "title": "Direct YouTube Video Links & Expanded Written Guides",
