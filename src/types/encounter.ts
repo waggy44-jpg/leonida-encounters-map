@@ -47,6 +47,16 @@ export interface Encounter {
   missableNote?: string;
   /** True if part of the 8 core Strangers & Freaks trophy strands */
   isCoreTrophyStrand?: boolean;
+  /** Optional verified direct written walkthrough URL */
+  guideUrl?: string;
+  /** Short source label for direct written guide (e.g. "PowerPyx", "GTABase") */
+  guideLabel?: string;
+  /** Optional verified direct YouTube video URL */
+  videoUrl?: string;
+  /** Optional custom label for direct YouTube video guide */
+  videoLabel?: string;
+  /** Optional custom search phrase for tailored YouTube walkthrough links */
+  guideQuery?: string;
 }
 
 export interface MapMeta {

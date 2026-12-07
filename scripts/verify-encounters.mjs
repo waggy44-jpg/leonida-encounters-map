@@ -11,6 +11,8 @@ const encounters = JSON.parse(await fs.readFile(ENCOUNTERS_PATH, 'utf8'));
 const meta = JSON.parse(await fs.readFile(META_PATH, 'utf8'));
 
 let errors = 0;
+let writtenGuides = 0;
+let youtubeOnlyPins = 0;
 const byId = new Map();
 for (let i = 0; i < encounters.length; i++) {
   const e = encounters[i];
@@ -27,6 +29,29 @@ for (let i = 0; i < encounters.length; i++) {
   if (!e.followUpNote || !e.followUpNote.trim()) {
     console.error(`Missing followUpNote on #${e.id}`);
     errors++;
+  }
+  if (e.guideUrl !== undefined) {
+    if (typeof e.guideUrl !== 'string' || !e.guideUrl.startsWith('https://')) {
+      console.error(`Invalid guideUrl on #${e.id}: ${e.guideUrl}`);
+      errors++;
+    }
+    if (typeof e.guideLabel !== 'string' || !e.guideLabel.trim()) {
+      console.error(`Missing guideLabel for guideUrl on #${e.id}`);
+      errors++;
+    }
+    writtenGuides++;
+  } else {
+    youtubeOnlyPins++;
+  }
+  if (e.videoUrl !== undefined) {
+    if (
+      typeof e.videoUrl !== 'string' ||
+      (!e.videoUrl.startsWith('https://www.youtube.com/') &&
+        !e.videoUrl.startsWith('https://youtu.be/'))
+    ) {
+      console.error(`Invalid videoUrl on #${e.id}: ${e.videoUrl}`);
+      errors++;
+    }
   }
 }
 
@@ -48,6 +73,7 @@ for (const e of encounters) {
 }
 
 console.log(`Validated ${encounters.length} encounters. Errors: ${errors}`);
+console.log(`Direct written guides: ${writtenGuides}, YouTube-only pins: ${youtubeOnlyPins}`);
 if (errors > 0) process.exit(1);
 
 // Render pins onto trimmed map for visual inspection

@@ -1,4 +1,4 @@
-const SHELL_CACHE = 'leonida-shell-v5';
+const SHELL_CACHE = 'leonida-shell-v6';
 const TILES_CACHE = 'leonida-tiles-v2';
 
 const SCOPE = self.registration.scope;

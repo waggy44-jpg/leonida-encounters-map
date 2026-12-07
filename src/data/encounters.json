@@ -8,7 +8,10 @@
     "strandTotal": 3,
     "region": "Hamlet / Pelican Valley",
     "landmark": "Skeeter's Bar noticeboard",
-    "coords": [554, 686],
+    "coords": [
+      554,
+      686
+    ],
     "timeOfDay": "night",
     "timeLabel": "Night · Dusk–04:00",
     "protagonist": "either",
@@ -18,9 +21,14 @@
       "Wait until nighttime (sleep at a safehouse if the marker shows locked during the day).",
       "Approach Kirk's purple optional-mission marker near Pelican Valley as either Jason or Lucia."
     ],
-    "followUpIds": [2],
+    "followUpIds": [
+      2
+    ],
     "followUpNote": "Follow-up: Pin #2 (Kirk — Part 2: Tree Effigies). Unlocks after waiting an in-game day or two for Kirk's text.",
-    "isCoreTrophyStrand": true
+    "isCoreTrophyStrand": true,
+    "guideUrl": "https://www.powerpyx.com/gta-6-search-for-the-skunk-ape-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Kirk Search for the Skunk Ape walkthrough"
   },
   {
     "id": 2,
@@ -31,7 +39,10 @@
     "strandTotal": 3,
     "region": "Grassrivers / Pelican Valley",
     "landmark": "Pelican Valley marsh trail",
-    "coords": [504, 724],
+    "coords": [
+      504,
+      724
+    ],
     "timeOfDay": "night",
     "timeLabel": "Night · 22:00–04:00",
     "protagonist": "either",
@@ -42,9 +53,14 @@
       "Use Focus (L3 + R3) while searching the tree lines to spot clues."
     ],
     "prerequisiteId": 1,
-    "followUpIds": [3],
+    "followUpIds": [
+      3
+    ],
     "followUpNote": "Follow-up: Pin #3 (Kirk — Part 3: Cottonmouth Lake Finale). Note that Pin #3 requires playing as Lucia.",
-    "isCoreTrophyStrand": true
+    "isCoreTrophyStrand": true,
+    "guideUrl": "https://www.powerpyx.com/gta-6-search-for-tree-effigies-locations-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Kirk Search for Tree Effigies walkthrough"
   },
   {
     "id": 3,
@@ -55,7 +71,10 @@
     "strandTotal": 3,
     "region": "Mariana County",
     "landmark": "Cottonmouth Lake",
-    "coords": [512, 768],
+    "coords": [
+      512,
+      768
+    ],
     "timeOfDay": "night",
     "timeLabel": "Night · 22:00–04:00",
     "protagonist": "lucia",
@@ -68,7 +87,10 @@
     "prerequisiteId": 2,
     "followUpIds": [],
     "followUpNote": "Final encounter in Kirk's strand (started at Pin #1 and Pin #2). No further follow-up.",
-    "isCoreTrophyStrand": true
+    "isCoreTrophyStrand": true,
+    "guideUrl": "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Help Kirk Find Mr Mangrove walkthrough"
   },
   {
     "id": 4,
@@ -79,7 +101,10 @@
     "strandTotal": 3,
     "region": "Kelly County",
     "landmark": "Starlet Motel noticeboard (Route 628)",
-    "coords": [366, 392],
+    "coords": [
+      366,
+      392
+    ],
     "timeOfDay": "day",
     "timeLabel": "Daytime recommended",
     "protagonist": "either",
@@ -89,9 +114,14 @@
       "Reading the flyer places Kyle's optional mission marker on McKittrick Farm to the northeast.",
       "Visit the farm during daytime as either protagonist."
     ],
-    "followUpIds": [5],
+    "followUpIds": [
+      5
+    ],
     "followUpNote": "Follow-up: Pin #5 (Kyle — Part 2: Chemical Collection) at McKittrick Farm.",
-    "isCoreTrophyStrand": true
+    "isCoreTrophyStrand": true,
+    "guideUrl": "https://www.powerpyx.com/gta-6-check-out-mckittrick-farm-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Check Out McKittrick Farm Kyle walkthrough"
   },
   {
     "id": 5,
@@ -102,7 +132,10 @@
     "strandTotal": 3,
     "region": "Kelly County",
     "landmark": "McKittrick Farm (North of Starlet Motel)",
-    "coords": [416, 366],
+    "coords": [
+      416,
+      366
+    ],
     "timeOfDay": "day",
     "timeLabel": "Daytime recommended",
     "protagonist": "either",
@@ -113,9 +146,14 @@
       "Speak with Kyle on-site to start the collection job."
     ],
     "prerequisiteId": 4,
-    "followUpIds": [6],
+    "followUpIds": [
+      6
+    ],
     "followUpNote": "Follow-up: Pin #6 (Kyle — Part 3: Check on Kyle) triggers later via text message.",
-    "isCoreTrophyStrand": true
+    "isCoreTrophyStrand": true,
+    "guideUrl": "https://www.powerpyx.com/gta-6-collect-chemicals-for-kyle-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Collect Chemicals for Kyle walkthrough"
   },
   {
     "id": 6,
@@ -126,7 +164,10 @@
     "strandTotal": 3,
     "region": "Kelly County",
     "landmark": "Kelly County / Leonard border airstrip",
-    "coords": [434, 352],
+    "coords": [
+      434,
+      352
+    ],
     "timeOfDay": "day",
     "timeLabel": "Daytime · After follow-up text",
     "protagonist": "either",
@@ -138,7 +179,10 @@
     "prerequisiteId": 5,
     "followUpIds": [],
     "followUpNote": "Final encounter in Kyle McKittrick's strand (started at Pin #4 and Pin #5). No further follow-up.",
-    "isCoreTrophyStrand": true
+    "isCoreTrophyStrand": true,
+    "guideUrl": "https://www.powerpyx.com/gta-6-buddy-check-on-kyle-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Buddy Check on Kyle walkthrough"
   },
   {
     "id": 7,
@@ -149,7 +193,10 @@
     "strandTotal": 4,
     "region": "Vice City (Salton)",
     "landmark": "Salton / El Rincón Notorio area",
-    "coords": [620, 536],
+    "coords": [
+      620,
+      536
+    ],
     "timeOfDay": "evening",
     "timeLabel": "Evening & Night",
     "protagonist": "either",
@@ -158,9 +205,14 @@
       "After Manuel texts you in Chapter 3, look for Yago's purple marker in Salton / Little Cuba.",
       "Arrive in the evening or at night with a fast car ready for street racing."
     ],
-    "followUpIds": [8],
+    "followUpIds": [
+      8
+    ],
     "followUpNote": "Follow-up: Pin #8 (Yago — Part 2: Bumper to Bumper). Note that Parts 2–4 require Jason.",
-    "isCoreTrophyStrand": true
+    "isCoreTrophyStrand": true,
+    "guideUrl": "https://www.powerpyx.com/gta-6-join-a-street-race-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Yago Join a Street Race walkthrough"
   },
   {
     "id": 8,
@@ -171,7 +223,10 @@
     "strandTotal": 4,
     "region": "Vice City (Little Cuba)",
     "landmark": "El Rincón Notorio restaurant",
-    "coords": [650, 526],
+    "coords": [
+      650,
+      526
+    ],
     "timeOfDay": "night",
     "timeLabel": "Evening & Night",
     "protagonist": "jason",
@@ -181,9 +236,14 @@
       "Switch to Jason (locked to Jason) and meet Yago at El Rincón Notorio in the evening or night."
     ],
     "prerequisiteId": 7,
-    "followUpIds": [9],
+    "followUpIds": [
+      9
+    ],
     "followUpNote": "Follow-up: Pin #9 (Yago — Part 3: Race Against Yago). Prioritize Pin #9 immediately—it has a limited-time hourglass window.",
-    "isCoreTrophyStrand": true
+    "isCoreTrophyStrand": true,
+    "guideUrl": "https://www.powerpyx.com/gta-6-bumper-to-bumper-mentor-yago-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Bumper to Bumper Yago walkthrough"
   },
   {
     "id": 9,
@@ -194,7 +254,10 @@
     "strandTotal": 4,
     "region": "Vice City (Downtown / Salton)",
     "landmark": "Downtown Vice City meetup",
-    "coords": [684, 532],
+    "coords": [
+      684,
+      532
+    ],
     "timeOfDay": "night",
     "timeLabel": "Evening & Night · Time-limited",
     "protagonist": "jason",
@@ -204,11 +267,16 @@
       "Switch to Jason and start the meetup before advancing story milestones."
     ],
     "prerequisiteId": 8,
-    "followUpIds": [10],
+    "followUpIds": [
+      10
+    ],
     "followUpNote": "Follow-up: Pin #10 (Yago — Part 4: Brother to Brother), also Jason-only.",
     "missable": true,
     "missableNote": "Chapter/time-limited in Chapter 3 (hourglass icon). If missed before late-story transitions, it may be locked out in endgame.",
-    "isCoreTrophyStrand": true
+    "isCoreTrophyStrand": true,
+    "guideUrl": "https://www.powerpyx.com/gta-6-race-against-yago-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Race Against Yago walkthrough"
   },
   {
     "id": 10,
@@ -219,7 +287,10 @@
     "strandTotal": 4,
     "region": "Vice City (Little Cuba)",
     "landmark": "Little Cuba meetup spot",
-    "coords": [660, 533],
+    "coords": [
+      660,
+      533
+    ],
     "timeOfDay": "evening",
     "timeLabel": "Evening & Night",
     "protagonist": "jason",
@@ -231,7 +302,10 @@
     "prerequisiteId": 9,
     "followUpIds": [],
     "followUpNote": "Final encounter in Yago's strand (Pin #7 → Pin #8 → Pin #9 → Pin #10). No further follow-up.",
-    "isCoreTrophyStrand": true
+    "isCoreTrophyStrand": true,
+    "guideUrl": "https://www.powerpyx.com/gta-6-brother-to-brother-back-up-yago-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Brother to Brother Yago walkthrough"
   },
   {
     "id": 11,
@@ -242,7 +316,10 @@
     "strandTotal": 3,
     "region": "Mariana County",
     "landmark": "Southpoint Airfield",
-    "coords": [546, 738],
+    "coords": [
+      546,
+      738
+    ],
     "timeOfDay": "day",
     "timeLabel": "Daytime",
     "protagonist": "jason",
@@ -251,9 +328,14 @@
       "Play as Jason in Chapter 4 or endgame free-roam until Pilot Pete calls.",
       "Travel south of Hamlet to Southpoint Airfield during daytime to begin the flight job."
     ],
-    "followUpIds": [12],
+    "followUpIds": [
+      12
+    ],
     "followUpNote": "Follow-up: Pin #12 (Pilot Pete — Part 2: Backseat Pilot) at Southpoint Airfield.",
-    "isCoreTrophyStrand": true
+    "isCoreTrophyStrand": true,
+    "guideUrl": "https://www.powerpyx.com/gta-6-the-last-mile-passing-the-torch-recover-petes-plane-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Pilot Pete Passing the Torch walkthrough"
   },
   {
     "id": 12,
@@ -264,7 +346,10 @@
     "strandTotal": 3,
     "region": "Mariana County",
     "landmark": "Southpoint Airfield",
-    "coords": [553, 742],
+    "coords": [
+      553,
+      742
+    ],
     "timeOfDay": "day",
     "timeLabel": "Daytime",
     "protagonist": "jason",
@@ -274,9 +359,14 @@
       "Return to Southpoint Airfield during daytime."
     ],
     "prerequisiteId": 11,
-    "followUpIds": [13],
+    "followUpIds": [
+      13
+    ],
     "followUpNote": "Follow-up: Pin #13 (Pilot Pete — Part 3: Pete's Deliveries) across regional airstrips.",
-    "isCoreTrophyStrand": true
+    "isCoreTrophyStrand": true,
+    "guideUrl": "https://www.powerpyx.com/gta-6-the-last-mile-backseat-pilot-deliver-packages-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Pilot Pete Backseat Pilot walkthrough"
   },
   {
     "id": 13,
@@ -287,7 +377,10 @@
     "strandTotal": 3,
     "region": "Kelly County",
     "landmark": "Wild Hog Airfield & drop-off strips",
-    "coords": [248, 372],
+    "coords": [
+      248,
+      372
+    ],
     "timeOfDay": "day",
     "timeLabel": "Daytime",
     "protagonist": "jason",
@@ -299,7 +392,10 @@
     "prerequisiteId": 12,
     "followUpIds": [],
     "followUpNote": "Final phase of Pilot Pete's strand (Pin #11 → Pin #12 → Pin #13). No further follow-up.",
-    "isCoreTrophyStrand": true
+    "isCoreTrophyStrand": true,
+    "guideUrl": "https://www.powerpyx.com/gta-6-petes-deliveries-southpoint-airfield-avery-allen-co-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Petes Deliveries Southpoint Airfield walkthrough"
   },
   {
     "id": 14,
@@ -310,7 +406,10 @@
     "strandTotal": 2,
     "region": "Mariana County (Watson Bay)",
     "landmark": "Public restroom wall poster",
-    "coords": [422, 704],
+    "coords": [
+      422,
+      704
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
     "protagonist": "solo",
@@ -320,9 +419,14 @@
       "Open your phone's WAiNK app (or L2/LT scan prompt) and scan the QR code on the poster.",
       "Scanning unlocks the follow-up meeting location in Tequesta."
     ],
-    "followUpIds": [15],
+    "followUpIds": [
+      15
+    ],
     "followUpNote": "Follow-up: Pin #15 (Dr. Merle — Part 2: Frank's Waffles) in Tequesta, Vice City.",
-    "isCoreTrophyStrand": true
+    "isCoreTrophyStrand": true,
+    "guideUrl": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Dr Merle No Flusher Tag QR poster locations"
   },
   {
     "id": 15,
@@ -333,7 +437,10 @@
     "strandTotal": 2,
     "region": "Vice City (Tequesta)",
     "landmark": "Frank's Waffles",
-    "coords": [676, 594],
+    "coords": [
+      676,
+      594
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
     "protagonist": "solo",
@@ -345,7 +452,10 @@
     "prerequisiteId": 14,
     "followUpIds": [],
     "followUpNote": "Final encounter in Dr. Merle's strand (Pin #14 → Pin #15). No further follow-up.",
-    "isCoreTrophyStrand": true
+    "isCoreTrophyStrand": true,
+    "guideUrl": "https://www.powerpyx.com/gta-6-the-final-flush-meet-at-franks-waffles-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 The Final Flush Franks Waffles walkthrough"
   },
   {
     "id": 16,
@@ -356,7 +466,10 @@
     "strandTotal": 2,
     "region": "North Leonard County",
     "landmark": "Freddie's Compound (North shore of Lake Leonida)",
-    "coords": [594, 244],
+    "coords": [
+      594,
+      244
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
     "protagonist": "either",
@@ -365,9 +478,14 @@
       "Drive to the backroads on the northern shore of Lake Leonida in North Leonard County.",
       "Approach the fortified survivalist compound as either Jason or Lucia to trigger the first test."
     ],
-    "followUpIds": [17],
+    "followUpIds": [
+      17
+    ],
     "followUpNote": "Follow-up: Pin #17 (Freddie — Part 2: Retest Freddie's Defenses) at the same compound.",
-    "isCoreTrophyStrand": true
+    "isCoreTrophyStrand": true,
+    "guideUrl": "https://www.powerpyx.com/gta-6-security-expert-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Freddie Security Expert walkthrough"
   },
   {
     "id": 17,
@@ -378,7 +496,10 @@
     "strandTotal": 2,
     "region": "North Leonard County",
     "landmark": "Freddie's Compound (Water Tower side)",
-    "coords": [602, 248],
+    "coords": [
+      602,
+      248
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime · After follow-up delay",
     "protagonist": "either",
@@ -390,7 +511,10 @@
     "prerequisiteId": 16,
     "followUpIds": [],
     "followUpNote": "Final encounter in Freddie's strand (Pin #16 → Pin #17). No further follow-up.",
-    "isCoreTrophyStrand": true
+    "isCoreTrophyStrand": true,
+    "guideUrl": "https://www.powerpyx.com/gta-6-retest-freddies-defenses-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Retest Freddies Defenses walkthrough"
   },
   {
     "id": 18,
@@ -401,7 +525,10 @@
     "strandTotal": 2,
     "region": "Port Gellhorn",
     "landmark": "Quonset hut NE of Moses Auto Repair",
-    "coords": [292, 358],
+    "coords": [
+      292,
+      358
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
     "protagonist": "solo",
@@ -411,9 +538,14 @@
       "Follow the tip-line clues to locate the 3 missing tourist sites (Pay 'n' Spray junkyard, trailer park water tower, and submerged vehicle).",
       "Visit the unmarked dome-shaped Quonset hut northeast of Moses Auto Repair solo to advance."
     ],
-    "followUpIds": [19],
+    "followUpIds": [
+      19
+    ],
     "followUpNote": "Follow-up: Pin #19 (Alvan West — Part 2: Kalaga Reservoir) in Lummox County.",
-    "isCoreTrophyStrand": true
+    "isCoreTrophyStrand": true,
+    "guideUrl": "https://www.powerpyx.com/gta-6-gellhorns-missing-tourists-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Gellhorns Missing Tourists Alvan West walkthrough"
   },
   {
     "id": 19,
@@ -424,7 +556,10 @@
     "strandTotal": 2,
     "region": "Lummox County",
     "landmark": "Abandoned mine near Dawson Dam / Kalaga Reservoir",
-    "coords": [520, 224],
+    "coords": [
+      520,
+      224
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime · After Pin #18",
     "protagonist": "solo",
@@ -434,9 +569,14 @@
       "Head north to Mount Kalaga National Park near Dawson Dam / Kalaga Reservoir to find the final marker."
     ],
     "prerequisiteId": 18,
-    "followUpIds": [65],
+    "followUpIds": [
+      65
+    ],
     "followUpNote": "Final trophy step in Alvan West's strand (Pin #18 → Pin #19). Optional secret follow-up: return solo several in-game days later at Pin #65.",
-    "isCoreTrophyStrand": true
+    "isCoreTrophyStrand": true,
+    "guideUrl": "https://www.powerpyx.com/gta-6-missing-person-return-to-the-trophy-room-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Missing Person Alvan West Kalaga Reservoir walkthrough"
   },
   {
     "id": 20,
@@ -447,7 +587,10 @@
     "strandTotal": 4,
     "region": "Vice Beach (Ocean Beach)",
     "landmark": "Park at southern end of Ocean Beach",
-    "coords": [862, 542],
+    "coords": [
+      862,
+      542
+    ],
     "timeOfDay": "day",
     "timeLabel": "Daytime",
     "protagonist": "either",
@@ -456,9 +599,14 @@
       "Look for the optional mission icon at the park on the southern end of Ocean Beach.",
       "Approach during daytime as either Jason or Lucia."
     ],
-    "followUpIds": [21],
+    "followUpIds": [
+      21
+    ],
     "followUpNote": "Follow-up: Pin #21 (Papa Audacity — Part 2: Trial by Tire & AudaCity Stunts) along Ocean Beach.",
-    "isCoreTrophyStrand": true
+    "isCoreTrophyStrand": true,
+    "guideUrl": "https://www.powerpyx.com/gta-6-the-unknown-stuntman-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 The Unknown Stuntman Papa Audacity walkthrough"
   },
   {
     "id": 21,
@@ -469,7 +617,10 @@
     "strandTotal": 4,
     "region": "Vice Beach (Ocean Beach)",
     "landmark": "Ocean Beach Strip",
-    "coords": [854, 520],
+    "coords": [
+      854,
+      520
+    ],
     "timeOfDay": "day",
     "timeLabel": "Daytime · After text",
     "protagonist": "either",
@@ -479,9 +630,14 @@
       "Head to the Ocean Beach stunt marker during daytime."
     ],
     "prerequisiteId": 20,
-    "followUpIds": [22],
+    "followUpIds": [
+      22
+    ],
     "followUpNote": "Follow-up: Pin #22 (Papa Audacity — Part 3: Catching a Whale) near Washington Beach.",
-    "isCoreTrophyStrand": true
+    "isCoreTrophyStrand": true,
+    "guideUrl": "https://www.powerpyx.com/gta-6-trial-by-tire-meet-the-audacity-engineer-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Trial by Tire Audacity Stunts walkthrough"
   },
   {
     "id": 22,
@@ -492,7 +648,10 @@
     "strandTotal": 4,
     "region": "Vice Beach (Washington Beach)",
     "landmark": "Vice Beach / Washington Beach",
-    "coords": [858, 466],
+    "coords": [
+      858,
+      466
+    ],
     "timeOfDay": "day",
     "timeLabel": "Daytime · After text",
     "protagonist": "either",
@@ -502,9 +661,14 @@
       "Travel up the Vice Beach coast toward Washington Beach during daytime to start the stunt."
     ],
     "prerequisiteId": 21,
-    "followUpIds": [23],
+    "followUpIds": [
+      23
+    ],
     "followUpNote": "Follow-up: Pin #23 (Papa Audacity — Part 4: The Audacity Launch Event).",
-    "isCoreTrophyStrand": true
+    "isCoreTrophyStrand": true,
+    "guideUrl": "https://www.powerpyx.com/gta-6-catching-a-whale-help-papa-audacity-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Catching a Whale Papa Audacity walkthrough"
   },
   {
     "id": 23,
@@ -515,7 +679,10 @@
     "strandTotal": 4,
     "region": "Vice Beach (Starfish Island)",
     "landmark": "Starfish Island / Vice Beach venue",
-    "coords": [782, 514],
+    "coords": [
+      782,
+      514
+    ],
     "timeOfDay": "evening",
     "timeLabel": "Daytime / Evening",
     "protagonist": "either",
@@ -527,7 +694,10 @@
     "prerequisiteId": 22,
     "followUpIds": [],
     "followUpNote": "Final encounter in Papa Audacity's strand (Pin #20 → Pin #21 → Pin #22 → Pin #23). No further follow-up.",
-    "isCoreTrophyStrand": true
+    "isCoreTrophyStrand": true,
+    "guideUrl": "https://www.powerpyx.com/gta-6-the-audacity-attend-the-launch-party-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 The Audacity Launch Party walkthrough"
   },
   {
     "id": 24,
@@ -538,7 +708,10 @@
     "strandTotal": 2,
     "region": "Lummox County",
     "landmark": "North Kelly / Mount Kalaga border",
-    "coords": [468, 264],
+    "coords": [
+      468,
+      264
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
     "protagonist": "jason",
@@ -547,9 +720,14 @@
       "Switch to Jason (Bret's hunting strand is Jason-only).",
       "Head to the forested foothills south of Mount Kalaga National Park to meet Bret."
     ],
-    "followUpIds": [25],
+    "followUpIds": [
+      25
+    ],
     "followUpNote": "Follow-up: Pin #25 (Bret Vogel — Part 2: Bret's Hunting Decks) in Mount Kalaga National Park.",
-    "isCoreTrophyStrand": false
+    "isCoreTrophyStrand": false,
+    "guideUrl": "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Veteran Hunted Meet Bret Vogel walkthrough"
   },
   {
     "id": 25,
@@ -560,7 +738,10 @@
     "strandTotal": 2,
     "region": "Lummox County",
     "landmark": "Mount Kalaga National Park",
-    "coords": [488, 224],
+    "coords": [
+      488,
+      224
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
     "protagonist": "jason",
@@ -572,7 +753,10 @@
     "prerequisiteId": 24,
     "followUpIds": [],
     "followUpNote": "Ongoing hunting contract board unlocked via Pin #24. No further story follow-up.",
-    "isCoreTrophyStrand": false
+    "isCoreTrophyStrand": false,
+    "guideUrl": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Brets Hunting Decks Target Locations"
   },
   {
     "id": 26,
@@ -583,7 +767,10 @@
     "strandTotal": 3,
     "region": "Kelly County",
     "landmark": "Thrillbilly Mud Club",
-    "coords": [465, 310],
+    "coords": [
+      465,
+      310
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
     "protagonist": "either",
@@ -592,9 +779,14 @@
       "Drive to the Thrillbilly Mud Club off-road park east of Manifest Canyon.",
       "Approach Billy's marker to start the mud-crew strand."
     ],
-    "followUpIds": [27],
+    "followUpIds": [
+      27
+    ],
     "followUpNote": "Follow-up: Pin #27 (Billy — Part 2: Dirt Crew Runs) near Frogswater trails.",
-    "isCoreTrophyStrand": false
+    "isCoreTrophyStrand": false,
+    "guideUrl": "https://www.powerpyx.com/gta-6-thrillbillies-check-out-the-mud-club-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Thrillbillies Billy Mud Club walkthrough"
   },
   {
     "id": 27,
@@ -605,7 +797,10 @@
     "strandTotal": 3,
     "region": "Kelly County",
     "landmark": "Frogswater / Mud Club trails",
-    "coords": [442, 336],
+    "coords": [
+      442,
+      336
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime · After text",
     "protagonist": "solo",
@@ -615,9 +810,14 @@
       "Approach solo when the marker appears along the Mud Club / Frogswater backroads."
     ],
     "prerequisiteId": 26,
-    "followUpIds": [28],
+    "followUpIds": [
+      28
+    ],
     "followUpNote": "Follow-up: Pin #28 (Billy — Part 3: Mall Rats & Finale).",
-    "isCoreTrophyStrand": false
+    "isCoreTrophyStrand": false,
+    "guideUrl": "https://www.powerpyx.com/gta-6-twist-wrist-smash-grab-join-billy-on-a-job-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Twist Wrist Smash Grab Billy walkthrough"
   },
   {
     "id": 28,
@@ -628,7 +828,10 @@
     "strandTotal": 3,
     "region": "Leonard County (Waning Sands)",
     "landmark": "Evergreen Mall of Waning Sands",
-    "coords": [742, 340],
+    "coords": [
+      742,
+      340
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime · Solo for Mall Rats",
     "protagonist": "either",
@@ -640,7 +843,10 @@
     "prerequisiteId": 27,
     "followUpIds": [],
     "followUpNote": "Final encounter in Billy's strand (Pin #26 → Pin #27 → Pin #28). No further follow-up.",
-    "isCoreTrophyStrand": false
+    "isCoreTrophyStrand": false,
+    "guideUrl": "https://www.powerpyx.com/gta-6-mall-rats-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Mall Rats Hometown Heroes Billy walkthrough"
   },
   {
     "id": 29,
@@ -651,7 +857,10 @@
     "strandTotal": 1,
     "region": "Leonard County (Belville)",
     "landmark": "Cellerica campus, Belville",
-    "coords": [660, 402],
+    "coords": [
+      660,
+      402
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
     "protagonist": "lucia",
@@ -662,7 +871,10 @@
     ],
     "followUpIds": [],
     "followUpNote": "Standalone multi-step strand anchored at Cellerica (no separate map pin follow-up).",
-    "isCoreTrophyStrand": false
+    "isCoreTrophyStrand": false,
+    "guideUrl": "https://www.powerpyx.com/gta-6-peach-join-the-cellerica-initiation-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Peach Andy Cellerica Initiation walkthrough"
   },
   {
     "id": 30,
@@ -673,7 +885,10 @@
     "strandTotal": 2,
     "region": "Port Gellhorn",
     "landmark": "Moses Auto Repair",
-    "coords": [284, 366],
+    "coords": [
+      284,
+      366
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
     "protagonist": "either",
@@ -682,9 +897,14 @@
       "Head to Moses Auto Repair in Port Gellhorn (Chapter 2+).",
       "Speak with Moses to get the first of six specific target vehicles to steal and deliver."
     ],
-    "followUpIds": [31],
+    "followUpIds": [
+      31
+    ],
     "followUpNote": "Follow-up: Pin #31 (Moses — Part 2: Collect Moses' Gift) after delivering all 6 vehicles.",
-    "isCoreTrophyStrand": false
+    "isCoreTrophyStrand": false,
+    "guideUrl": "https://www.powerpyx.com/gta-6-moses-take-a-vehicle-to-moses-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Steal Vehicles for Moses walkthrough"
   },
   {
     "id": 31,
@@ -695,7 +915,10 @@
     "strandTotal": 2,
     "region": "Port Gellhorn",
     "landmark": "Moses Auto Repair",
-    "coords": [290, 369],
+    "coords": [
+      290,
+      369
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime · After 6 deliveries",
     "protagonist": "either",
@@ -707,7 +930,10 @@
     "prerequisiteId": 30,
     "followUpIds": [],
     "followUpNote": "Final step in Moses' vehicle strand (started at Pin #30). No further follow-up.",
-    "isCoreTrophyStrand": false
+    "isCoreTrophyStrand": false,
+    "guideUrl": "https://www.powerpyx.com/gta-6-collect-moses-gift-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Collect Moses Gift walkthrough"
   },
   {
     "id": 32,
@@ -718,7 +944,10 @@
     "strandTotal": 1,
     "region": "Vice City (Little Cuba)",
     "landmark": "Yasmani's vape & smoke shop",
-    "coords": [656, 524],
+    "coords": [
+      656,
+      524
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
     "protagonist": "either",
@@ -729,7 +958,10 @@
     ],
     "followUpIds": [],
     "followUpNote": "Self-contained 4-mission strand starting and advancing at Yasmani's shop. No separate pin follow-up.",
-    "isCoreTrophyStrand": false
+    "isCoreTrophyStrand": false,
+    "guideUrl": "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Yasmanis Smoke Shop Jobs walkthrough"
   },
   {
     "id": 33,
@@ -740,7 +972,10 @@
     "strandTotal": 1,
     "region": "Vice City (Crosstown)",
     "landmark": "Crosstown / Rockridge border",
-    "coords": [676, 494],
+    "coords": [
+      676,
+      494
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
     "protagonist": "either",
@@ -751,7 +986,10 @@
     ],
     "followUpIds": [],
     "followUpNote": "Starts Tyrone's district-wide lab strand from this Vice City hub. No separate numbered follow-up.",
-    "isCoreTrophyStrand": false
+    "isCoreTrophyStrand": false,
+    "guideUrl": "https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Tyrone All Kitty Litter Lab Locations"
   },
   {
     "id": 34,
@@ -762,7 +1000,10 @@
     "strandTotal": 3,
     "region": "Vice City (Downtown)",
     "landmark": "IAA Friends of Freedom memorial wall",
-    "coords": [702, 528],
+    "coords": [
+      702,
+      528
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
     "protagonist": "either",
@@ -771,9 +1012,14 @@
       "Head to the IAA Friends of Freedom memorial wall in Downtown Vice City (Chapter 3+).",
       "Speak with Jose Bermudez to begin investigating old bunker leads."
     ],
-    "followUpIds": [87],
+    "followUpIds": [
+      87
+    ],
     "followUpNote": "Follow-up: Pin #87 (Sharktooth Island Bunker) and Pin #88 (Big Pine IAA Black Site) to complete the Project Rumba bunker strand.",
-    "isCoreTrophyStrand": false
+    "isCoreTrophyStrand": false,
+    "guideUrl": "https://www.gtabase.com/gta-6/strangers/president-russos-bunkers",
+    "guideLabel": "GTABase",
+    "guideQuery": "GTA 6 Jose Bermudez President Russos Bunkers Project Rumba"
   },
   {
     "id": 35,
@@ -784,7 +1030,10 @@
     "strandTotal": 1,
     "region": "Vice City (Gloriana Key)",
     "landmark": "Vice City Oceanarium",
-    "coords": [742, 612],
+    "coords": [
+      742,
+      612
+    ],
     "timeOfDay": "day",
     "timeLabel": "Daytime",
     "protagonist": "either",
@@ -795,7 +1044,10 @@
     ],
     "followUpIds": [],
     "followUpNote": "Standalone strand anchored at the Oceanarium. No separate pin follow-up.",
-    "isCoreTrophyStrand": false
+    "isCoreTrophyStrand": false,
+    "guideUrl": "https://www.powerpyx.com/gta-6-dodo-rise-meet-with-the-dodos-contact-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Rosebud Dodo Rise Oceanarium walkthrough"
   },
   {
     "id": 36,
@@ -806,7 +1058,10 @@
     "strandTotal": 1,
     "region": "Leonida Keys (Key Lento)",
     "landmark": "Kenton's shop in Key Lento",
-    "coords": [562, 842],
+    "coords": [
+      562,
+      842
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime · Restores Ch.3+/Endgame",
     "protagonist": "jason",
@@ -817,7 +1072,10 @@
     ],
     "followUpIds": [],
     "followUpNote": "Unlocks shipwreck dive markers directly on your in-game map. No separate numbered pin follow-up.",
-    "isCoreTrophyStrand": false
+    "isCoreTrophyStrand": false,
+    "guideUrl": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Kenton Rees Coastal Dive Sites Locations"
   },
   {
     "id": 37,
@@ -828,7 +1086,10 @@
     "strandTotal": 1,
     "region": "Leonida Keys (Key Lento)",
     "landmark": "Key Lento neighborhood",
-    "coords": [574, 832],
+    "coords": [
+      574,
+      832
+    ],
     "timeOfDay": "day",
     "timeLabel": "Daytime · Chapter 1 Only",
     "protagonist": "either",
@@ -841,7 +1102,10 @@
     "followUpNote": "Standalone Chapter 1 strand (no follow-up in endgame).",
     "missable": true,
     "missableNote": "Chapter 1 exclusive: expires once you move past Chapter 1.",
-    "isCoreTrophyStrand": false
+    "isCoreTrophyStrand": false,
+    "guideUrl": "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Get Shirleys Rum Chapter 1 walkthrough"
   },
   {
     "id": 38,
@@ -849,7 +1113,10 @@
     "category": "event",
     "region": "Ambrosia",
     "landmark": "Ambrosia outskirts backroad",
-    "coords": [548, 354],
+    "coords": [
+      548,
+      354
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
     "protagonist": "either",
@@ -859,7 +1126,8 @@
       "Use Focus (L3 + R3) if you hear shouting or metallic clatter near secluded structures."
     ],
     "followUpIds": [],
-    "followUpNote": "Standalone world event (no follow-up encounter)."
+    "followUpNote": "Standalone world event (no follow-up encounter).",
+    "guideQuery": "GTA 6 Paranoid Prepper Secluded Bunker Ambrosia"
   },
   {
     "id": 39,
@@ -867,7 +1135,10 @@
     "category": "random",
     "region": "Kelly County",
     "landmark": "Frogswater backroads",
-    "coords": [434, 342],
+    "coords": [
+      434,
+      342
+    ],
     "timeOfDay": "day",
     "timeLabel": "Daytime / Afternoon",
     "protagonist": "either",
@@ -877,7 +1148,8 @@
       "Listen for distant gunfire or shouting and click L3 + R3 (Focus) to pinpoint the source."
     ],
     "followUpIds": [],
-    "followUpNote": "Standalone random encounter (no follow-up encounter)."
+    "followUpNote": "Standalone random encounter (no follow-up encounter).",
+    "guideQuery": "GTA 6 Frogswater Backroad Shooting Party Kelly County"
   },
   {
     "id": 40,
@@ -888,7 +1160,10 @@
     "strandTotal": 2,
     "region": "Kelly County",
     "landmark": "NW of Starlet Motel (Butternut Rd & US-183 / E of SR-73)",
-    "coords": [345, 376],
+    "coords": [
+      345,
+      376
+    ],
     "timeOfDay": "late-night",
     "timeLabel": "Late Night · 23:00–04:00",
     "protagonist": "solo",
@@ -898,8 +1173,13 @@
       "Advance time at a safehouse until late night (most reliable between 11:00 PM and 2:00–4:00 AM).",
       "Check dirt road turnoffs NW of Starlet Motel (near Butternut Rd & US-183, or east of SR-73 by the rail tracks) for an abandoned car with flashing headlights and follow the trail."
     ],
-    "followUpIds": [66],
-    "followUpNote": "Follow-up: Pin #66 (Swamp Underground Site south of Hamlet) after sleeping across several in-game nights. Contributes to 'The Truth Is Out There'."
+    "followUpIds": [
+      66
+    ],
+    "followUpNote": "Follow-up: Pin #66 (Swamp Underground Site south of Hamlet) after sleeping across several in-game nights. Contributes to 'The Truth Is Out There'.",
+    "guideUrl": "https://www.powerpyx.com/gta-6-ufo-aliens-easter-egg-location/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Starlet Motel UFO Abduction Easter Egg"
   },
   {
     "id": 41,
@@ -907,7 +1187,10 @@
     "category": "random",
     "region": "Port Gellhorn",
     "landmark": "Port Gellhorn residential streets",
-    "coords": [278, 352],
+    "coords": [
+      278,
+      352
+    ],
     "timeOfDay": "late-night",
     "timeLabel": "Late Night · 00:00–03:00",
     "protagonist": "either",
@@ -917,7 +1200,8 @@
       "Watch for houses with open garage doors and ambient activity inside."
     ],
     "followUpIds": [],
-    "followUpNote": "Standalone random encounter (no follow-up encounter)."
+    "followUpNote": "Standalone random encounter (no follow-up encounter).",
+    "guideQuery": "GTA 6 Port Gellhorn Open Garage Break In Random Encounter"
   },
   {
     "id": 42,
@@ -925,7 +1209,10 @@
     "category": "random",
     "region": "Vice City (Bayside)",
     "landmark": "Bayside ground-floor courtyard",
-    "coords": [712, 466],
+    "coords": [
+      712,
+      466
+    ],
     "timeOfDay": "day",
     "timeLabel": "Daytime / Evening",
     "protagonist": "either",
@@ -935,7 +1222,8 @@
       "Walk slowly past ground-floor courtyards and wait near neighbors talking to unlock interaction prompts."
     ],
     "followUpIds": [],
-    "followUpNote": "Standalone ambient encounter (no follow-up encounter)."
+    "followUpNote": "Standalone ambient encounter (no follow-up encounter).",
+    "guideQuery": "GTA 6 Bayside Apartment Gossip Random Encounter"
   },
   {
     "id": 43,
@@ -943,7 +1231,10 @@
     "category": "event",
     "region": "Vice City (Bayside)",
     "landmark": "Lombank branch, Bayside",
-    "coords": [720, 474],
+    "coords": [
+      720,
+      474
+    ],
     "timeOfDay": "day",
     "timeLabel": "Daytime",
     "protagonist": "either",
@@ -953,7 +1244,8 @@
       "Watch for armed NPCs or sirens signaling an active bank hold-up."
     ],
     "followUpIds": [],
-    "followUpNote": "Standalone world event (one-time encounter; no follow-up)."
+    "followUpNote": "Standalone world event (one-time encounter; no follow-up).",
+    "guideQuery": "GTA 6 Bayside Lombank Heist Random Event"
   },
   {
     "id": 44,
@@ -961,7 +1253,10 @@
     "category": "random",
     "region": "Vice City (Crosstown)",
     "landmark": "Crosstown residential block",
-    "coords": [692, 493],
+    "coords": [
+      692,
+      493
+    ],
     "timeOfDay": "day",
     "timeLabel": "Daytime / Evening",
     "protagonist": "either",
@@ -971,7 +1266,8 @@
       "Use Focus (L3 + R3) to spot the tactical perimeter around the apartment building."
     ],
     "followUpIds": [],
-    "followUpNote": "Standalone random encounter (no follow-up encounter)."
+    "followUpNote": "Standalone random encounter (no follow-up encounter).",
+    "guideQuery": "GTA 6 Crosstown Apartment SWAT Raid Random Encounter"
   },
   {
     "id": 45,
@@ -979,7 +1275,10 @@
     "category": "random",
     "region": "Vice City (Downtown / Canals)",
     "landmark": "Storm drain grate near canal edge",
-    "coords": [704, 536],
+    "coords": [
+      704,
+      536
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime · On foot",
     "protagonist": "either",
@@ -989,7 +1288,8 @@
       "Click L3 + R3 (Focus) if a passerby stops or mentions a voice coming from below."
     ],
     "followUpIds": [],
-    "followUpNote": "Standalone random encounter (no follow-up encounter)."
+    "followUpNote": "Standalone random encounter (no follow-up encounter).",
+    "guideQuery": "GTA 6 Voice in the Storm Drain Random Encounter"
   },
   {
     "id": 46,
@@ -997,7 +1297,10 @@
     "category": "random",
     "region": "Vice City (Little Cuba)",
     "landmark": "Local pawn shop storefront",
-    "coords": [648, 535],
+    "coords": [
+      648,
+      535
+    ],
     "timeOfDay": "day",
     "timeLabel": "Daytime",
     "protagonist": "either",
@@ -1007,7 +1310,8 @@
       "Listen for glass breaking or commotion inside the shop and approach the door."
     ],
     "followUpIds": [],
-    "followUpNote": "Standalone random encounter (no follow-up encounter)."
+    "followUpNote": "Standalone random encounter (no follow-up encounter).",
+    "guideQuery": "GTA 6 Little Cuba Pawn Shop Bikini Robbery Random Encounter"
   },
   {
     "id": 47,
@@ -1015,7 +1319,10 @@
     "category": "random",
     "region": "Vice City (Peacock Bay)",
     "landmark": "Peacock Bay coastal road",
-    "coords": [666, 642],
+    "coords": [
+      666,
+      642
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime · Listen for sirens",
     "protagonist": "either",
@@ -1025,7 +1332,8 @@
       "Listen for police sirens and screeching tires; use Focus (L3 + R3) to track the wreck."
     ],
     "followUpIds": [],
-    "followUpNote": "Standalone random encounter (no follow-up encounter)."
+    "followUpNote": "Standalone random encounter (no follow-up encounter).",
+    "guideQuery": "GTA 6 Peacock Bay Gang Pursuit Crash Random Encounter"
   },
   {
     "id": 48,
@@ -1033,7 +1341,10 @@
     "category": "random",
     "region": "Vice Beach Offshore",
     "landmark": "Deep ocean east of Vice Beach / Catalan Bay",
-    "coords": [896, 560],
+    "coords": [
+      896,
+      560
+    ],
     "timeOfDay": "day",
     "timeLabel": "Daytime · Swim solo offshore",
     "protagonist": "solo",
@@ -1043,7 +1354,8 @@
       "Swim in open water for a couple of minutes until the encounter spawns nearby."
     ],
     "followUpIds": [],
-    "followUpNote": "Standalone random encounter (no follow-up encounter)."
+    "followUpNote": "Standalone random encounter (no follow-up encounter).",
+    "guideQuery": "GTA 6 Lucky Dog Offshore Jet Ski Random Encounter"
   },
   {
     "id": 49,
@@ -1051,7 +1363,10 @@
     "category": "random",
     "region": "Mariana County (Hamlet South)",
     "landmark": "Old Fort Road Bridge / Swamp border",
-    "coords": [540, 710],
+    "coords": [
+      540,
+      710
+    ],
     "timeOfDay": "night",
     "timeLabel": "Night",
     "protagonist": "either",
@@ -1061,7 +1376,10 @@
       "Keep headlights on and use Focus (L3 + R3) if you hear rustling near the water's edge."
     ],
     "followUpIds": [],
-    "followUpNote": "Standalone random sighting (distinct from Kirk's strand at Pin #1–#3)."
+    "followUpNote": "Standalone random sighting (distinct from Kirk's strand at Pin #1–#3).",
+    "guideUrl": "https://www.powerpyx.com/gta-6-bigfoot-sasquatch-easter-egg-location/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Bigfoot Sasquatch Swamp Edge Wildlife Sighting"
   },
   {
     "id": 50,
@@ -1069,7 +1387,10 @@
     "category": "event",
     "region": "Mariana County (Grassrivers)",
     "landmark": "Grassrivers wetlands",
-    "coords": [450, 668],
+    "coords": [
+      450,
+      668
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
     "protagonist": "either",
@@ -1079,7 +1400,8 @@
       "Look for rising smoke or listen for a low-flying plane sputtering overhead."
     ],
     "followUpIds": [],
-    "followUpNote": "Standalone world event (no follow-up encounter)."
+    "followUpNote": "Standalone world event (no follow-up encounter).",
+    "guideQuery": "GTA 6 Grassrivers Smuggler Plane Crash Random Event"
   },
   {
     "id": 51,
@@ -1087,7 +1409,10 @@
     "category": "random",
     "region": "Leonida Keys (Corsair Key)",
     "landmark": "US-1A Rest Stop bathroom",
-    "coords": [676, 754],
+    "coords": [
+      676,
+      754
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime · Scan with WAiNK",
     "protagonist": "either",
@@ -1097,7 +1422,8 @@
       "Check inside the bathroom stall and open your phone's WAiNK app to scan the hidden code."
     ],
     "followUpIds": [],
-    "followUpNote": "Starts a localized scavenger trail from this rest stop (no separate numbered pin follow-up)."
+    "followUpNote": "Starts a localized scavenger trail from this rest stop (no separate numbered pin follow-up).",
+    "guideQuery": "GTA 6 Corsair Key US-1A Rest Stop QR Scavenger Hunt"
   },
   {
     "id": 52,
@@ -1105,7 +1431,10 @@
     "category": "random",
     "region": "Leonida Keys (Abismo Key)",
     "landmark": "Abismo Key off-road trail",
-    "coords": [446, 898],
+    "coords": [
+      446,
+      898
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
     "protagonist": "either",
@@ -1115,7 +1444,8 @@
       "Listen for calls for help or spinning tires; approach cautiously."
     ],
     "followUpIds": [],
-    "followUpNote": "Standalone random encounter (no follow-up encounter)."
+    "followUpNote": "Standalone random encounter (no follow-up encounter).",
+    "guideQuery": "GTA 6 Abismo Key Stranded Van Random Encounter"
   },
   {
     "id": 53,
@@ -1123,7 +1453,10 @@
     "category": "event",
     "region": "Vice City (Crosstown)",
     "landmark": "Marbelle Hotel (south/beside Pizza Pete)",
-    "coords": [696, 486],
+    "coords": [
+      696,
+      486
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
     "protagonist": "either",
@@ -1134,7 +1467,8 @@
       "Explore the upper floor carefully as the atmosphere shifts (contributes to 'The Truth Is Out There')."
     ],
     "followUpIds": [],
-    "followUpNote": "Standalone horror world event (no follow-up encounter)."
+    "followUpNote": "Standalone horror world event (no follow-up encounter).",
+    "guideQuery": "GTA 6 Marbelle Hotel Silent Hill Easter Egg"
   },
   {
     "id": 54,
@@ -1145,7 +1479,10 @@
     "strandTotal": 3,
     "region": "Lummox County",
     "landmark": "Backroads north of Dawson Dam / Kalaga Reservoir",
-    "coords": [510, 212],
+    "coords": [
+      510,
+      212
+    ],
     "timeOfDay": "late-night",
     "timeLabel": "Late Night · 23:30–03:00",
     "protagonist": "solo",
@@ -1155,8 +1492,11 @@
       "Cruise the winding dark backroads north of Dawson Dam / Kalaga Reservoir between 11:30 PM and 3:00 AM.",
       "If fog rolls in abruptly and your engine acts up, stay inside your car on the road."
     ],
-    "followUpIds": [55],
-    "followUpNote": "Alternate Roadside Ghost spawn locations: Pin #55 (Sassafras Rd) and Pin #56 (MacAlister Gold Mine bridge)."
+    "followUpIds": [
+      55
+    ],
+    "followUpNote": "Alternate Roadside Ghost spawn locations: Pin #55 (Sassafras Rd) and Pin #56 (MacAlister Gold Mine bridge).",
+    "guideQuery": "GTA 6 Roadside Ghost Dawson Dam Kalaga Spawn Locations"
   },
   {
     "id": 55,
@@ -1167,7 +1507,10 @@
     "strandTotal": 3,
     "region": "Lummox County",
     "landmark": "Sassafras Road (SR-45), SW Lummox County",
-    "coords": [378, 234],
+    "coords": [
+      378,
+      234
+    ],
     "timeOfDay": "late-night",
     "timeLabel": "Late Night · 23:30–03:00",
     "protagonist": "solo",
@@ -1177,8 +1520,11 @@
       "Drive along Sassafras Road (SR-45) in southwest Lummox County during late-night hours (11:30 PM–3:00 AM)."
     ],
     "prerequisiteId": 54,
-    "followUpIds": [56],
-    "followUpNote": "Related Roadside Ghost spawn points: Pin #54 (Dawson Dam) and Pin #56 (MacAlister Gold Mine bridge)."
+    "followUpIds": [
+      56
+    ],
+    "followUpNote": "Related Roadside Ghost spawn points: Pin #54 (Dawson Dam) and Pin #56 (MacAlister Gold Mine bridge).",
+    "guideQuery": "GTA 6 Roadside Ghost Sassafras Road SR-45 Spawn"
   },
   {
     "id": 56,
@@ -1189,7 +1535,10 @@
     "strandTotal": 3,
     "region": "Lummox County",
     "landmark": "Bridge near MacAlister Gold Mine",
-    "coords": [465, 165],
+    "coords": [
+      465,
+      165
+    ],
     "timeOfDay": "late-night",
     "timeLabel": "Late Night · 23:30–03:00",
     "protagonist": "solo",
@@ -1200,7 +1549,8 @@
     ],
     "prerequisiteId": 55,
     "followUpIds": [],
-    "followUpNote": "Third verified Roadside Ghost spawn location (see also Pin #54 and Pin #55). No follow-up."
+    "followUpNote": "Third verified Roadside Ghost spawn location (see also Pin #54 and Pin #55). No follow-up.",
+    "guideQuery": "GTA 6 Roadside Ghost MacAlister Gold Mine Bridge"
   },
   {
     "id": 57,
@@ -1208,7 +1558,10 @@
     "category": "event",
     "region": "Vice Beach (Ocean Beach)",
     "landmark": "Haymarket Building reception",
-    "coords": [858, 532],
+    "coords": [
+      858,
+      532
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
     "protagonist": "either",
@@ -1218,7 +1571,8 @@
       "Spot the lone red balloon beside one elevator bank, call the alternate elevator, and step inside."
     ],
     "followUpIds": [],
-    "followUpNote": "Standalone horror world event (no follow-up encounter)."
+    "followUpNote": "Standalone horror world event (no follow-up encounter).",
+    "guideQuery": "GTA 6 Haymarket Building Red Balloon Elevator Clown Easter Egg"
   },
   {
     "id": 58,
@@ -1226,7 +1580,10 @@
     "category": "event",
     "region": "Mariana County (Capri)",
     "landmark": "NW corner of Tortoise Lake, Capri",
-    "coords": [298, 520],
+    "coords": [
+      298,
+      520
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
     "protagonist": "either",
@@ -1237,7 +1594,8 @@
       "Bring Molotovs or fuel (standard bullets will not suffice once it begins)."
     ],
     "followUpIds": [],
-    "followUpNote": "Standalone occult world event (no follow-up encounter)."
+    "followUpNote": "Standalone occult world event (no follow-up encounter).",
+    "guideQuery": "GTA 6 Tortoise Lake Abandoned Warehouse TO LET Easter Egg"
   },
   {
     "id": 59,
@@ -1248,7 +1606,10 @@
     "strandTotal": 2,
     "region": "Lummox County (Grayson)",
     "landmark": "Grayson town streets",
-    "coords": [368, 206],
+    "coords": [
+      368,
+      206
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
     "protagonist": "either",
@@ -1257,8 +1618,11 @@
       "Explore the streets and alleys of Grayson on foot while keeping an eye out for a black cat.",
       "Approach the cat twice across separate sightings in town until it vanishes."
     ],
-    "followUpIds": [60],
-    "followUpNote": "Follow-up: Pin #60 (Benson Real Estate Office & Pet Cemetery) at night."
+    "followUpIds": [
+      60
+    ],
+    "followUpNote": "Follow-up: Pin #60 (Benson Real Estate Office & Pet Cemetery) at night.",
+    "guideQuery": "GTA 6 Grayson Black Cat Easter Egg"
   },
   {
     "id": 60,
@@ -1269,7 +1633,10 @@
     "strandTotal": 2,
     "region": "Lummox County (Grayson South)",
     "landmark": "Benson Real Estate Office → Pet Cemetery",
-    "coords": [355, 224],
+    "coords": [
+      355,
+      224
+    ],
     "timeOfDay": "night",
     "timeLabel": "Night · After Pin #59",
     "protagonist": "either",
@@ -1280,7 +1647,8 @@
     ],
     "prerequisiteId": 59,
     "followUpIds": [],
-    "followUpNote": "Final step of the Grayson Black Cat mystery (started at Pin #59). No further follow-up."
+    "followUpNote": "Final step of the Grayson Black Cat mystery (started at Pin #59). No further follow-up.",
+    "guideQuery": "GTA 6 Grayson Benson Real Estate Pet Cemetery Black Cat"
   },
   {
     "id": 61,
@@ -1291,7 +1659,10 @@
     "strandTotal": 2,
     "region": "Leonard County (Little Hardin Island)",
     "landmark": "St. Lucia Lighthouse, north tip",
-    "coords": [786, 232],
+    "coords": [
+      786,
+      232
+    ],
     "timeOfDay": "late-night",
     "timeLabel": "Late Night · 00:00–01:00",
     "protagonist": "either",
@@ -1301,8 +1672,11 @@
       "Climb to the top at midnight when thick fog rolls in and listen for voices.",
       "Between 12:30 AM and 1:00 AM, inspect the base of the tower and the ruined house for a 1909 photo and logbook."
     ],
-    "followUpIds": [62],
-    "followUpNote": "Immediate timed follow-up: Pin #62 (Offshore Dive & Horizon) between 01:00 and 01:45 AM."
+    "followUpIds": [
+      62
+    ],
+    "followUpNote": "Immediate timed follow-up: Pin #62 (Offshore Dive & Horizon) between 01:00 and 01:45 AM.",
+    "guideQuery": "GTA 6 St Lucia Lighthouse Ghost Easter Egg Little Hardin Island"
   },
   {
     "id": 62,
@@ -1313,7 +1687,10 @@
     "strandTotal": 2,
     "region": "Millport Basin (Off Little Hardin)",
     "landmark": "Dock waters & Lighthouse top",
-    "coords": [798, 218],
+    "coords": [
+      798,
+      218
+    ],
     "timeOfDay": "late-night",
     "timeLabel": "Late Night · 01:00–01:45",
     "protagonist": "either",
@@ -1325,7 +1702,8 @@
     ],
     "prerequisiteId": 61,
     "followUpIds": [],
-    "followUpNote": "Final phase of the St. Lucia Lighthouse mystery (started at Pin #61). No further follow-up."
+    "followUpNote": "Final phase of the St. Lucia Lighthouse mystery (started at Pin #61). No further follow-up.",
+    "guideQuery": "GTA 6 St Lucia Lighthouse Cursed Knife Ghost Ship"
   },
   {
     "id": 63,
@@ -1336,7 +1714,10 @@
     "strandTotal": 2,
     "region": "Leonida Keys (Key Lento)",
     "landmark": "Badger R&D concrete radio tower",
-    "coords": [570, 848],
+    "coords": [
+      570,
+      848
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
     "protagonist": "solo",
@@ -1346,8 +1727,11 @@
       "Climb the interior stairs of the Badger R&D tower in Key Lento (near Nifty Threads) and activate the electrical box lever and TV panel button.",
       "Visit the 12 Leonida Power & Light substations in order (starting Downtown, Balsero, Key Lento, Penmarch Isle…), pressing only the pink-taped switch at each stop until a text arrives."
     ],
-    "followUpIds": [64],
-    "followUpNote": "Follow-up: Pin #64 (Turtle Head Power Station — Reactor 2) once the \"U-235 REACTOR2 19-06\" text arrives."
+    "followUpIds": [
+      64
+    ],
+    "followUpNote": "Follow-up: Pin #64 (Turtle Head Power Station — Reactor 2) once the \"U-235 REACTOR2 19-06\" text arrives.",
+    "guideQuery": "GTA 6 Badger R&D Tower 12 Substations Retro Signal Easter Egg"
   },
   {
     "id": 64,
@@ -1358,7 +1742,10 @@
     "strandTotal": 2,
     "region": "South Vice-Dale",
     "landmark": "T.H. Power Station (Reactor 2)",
-    "coords": [626, 704],
+    "coords": [
+      626,
+      704
+    ],
     "timeOfDay": "night",
     "timeLabel": "Night · 19:00–06:00",
     "protagonist": "solo",
@@ -1370,7 +1757,8 @@
     ],
     "prerequisiteId": 63,
     "followUpIds": [],
-    "followUpNote": "Final step of the Badger R&D / Retro Signal sequence (started at Pin #63). No further follow-up."
+    "followUpNote": "Final step of the Badger R&D / Retro Signal sequence (started at Pin #63). No further follow-up.",
+    "guideQuery": "GTA 6 Turtle Head Power Station Reactor 2 Portal Easter Egg"
   },
   {
     "id": 65,
@@ -1381,7 +1769,10 @@
     "strandTotal": 3,
     "region": "Lummox County",
     "landmark": "Abandoned mine north of Kalaga Reservoir",
-    "coords": [528, 216],
+    "coords": [
+      528,
+      216
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime · Days after Pin #19",
     "protagonist": "solo",
@@ -1394,7 +1785,8 @@
     "prerequisiteId": 19,
     "followUpIds": [],
     "followUpNote": "Hidden epilogue to Alvan West's strand (Pin #18 → Pin #19 → Pin #65). No further follow-up.",
-    "isCoreTrophyStrand": false
+    "isCoreTrophyStrand": false,
+    "guideQuery": "GTA 6 Alvan West Return to Kalaga Mine Secret"
   },
   {
     "id": 66,
@@ -1405,7 +1797,10 @@
     "strandTotal": 2,
     "region": "Mariana County (Pelican Valley)",
     "landmark": "Swamps south of Hamlet",
-    "coords": [528, 728],
+    "coords": [
+      528,
+      728
+    ],
     "timeOfDay": "late-night",
     "timeLabel": "Late Night · After Pin #40",
     "protagonist": "solo",
@@ -1417,7 +1812,8 @@
     ],
     "prerequisiteId": 40,
     "followUpIds": [],
-    "followUpNote": "Follow-up destination to the Starlet Motel anomaly (started at Pin #40). No further follow-up."
+    "followUpNote": "Follow-up destination to the Starlet Motel anomaly (started at Pin #40). No further follow-up.",
+    "guideQuery": "GTA 6 UFO Abduction Swamp Underground Site South of Hamlet"
   },
   {
     "id": 67,
@@ -1428,7 +1824,10 @@
     "strandTotal": 2,
     "region": "Vice City (La Perle / Bayside)",
     "landmark": "Suburban parking lots (e.g. Aline's Vintage)",
-    "coords": [664, 478],
+    "coords": [
+      664,
+      478
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
     "protagonist": "solo",
@@ -1437,8 +1836,13 @@
       "Make sure you are completely solo (having your partner along prevents this encounter from spawning).",
       "Cruise suburban Vice City parking lots or Grayson streets and stop when a woman asks for help lifting a couch into a pickup truck."
     ],
-    "followUpIds": [68],
-    "followUpNote": "Leads directly to Pin #68 (Hyde Island) upon triggering the roadside interaction."
+    "followUpIds": [
+      68
+    ],
+    "followUpNote": "Leads directly to Pin #68 (Hyde Island) upon triggering the roadside interaction.",
+    "guideUrl": "https://www.powerpyx.com/gta-6-hyde-island-kidnapping-easter-egg/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Couch Loading Pickup Hyde Island Kidnapping Easter Egg"
   },
   {
     "id": 68,
@@ -1449,7 +1853,10 @@
     "strandTotal": 2,
     "region": "Lummox County (Hyde Island)",
     "landmark": "Hyde Island (North of Moreau River)",
-    "coords": [568, 102],
+    "coords": [
+      568,
+      102
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
     "protagonist": "solo",
@@ -1460,7 +1867,10 @@
     ],
     "prerequisiteId": 67,
     "followUpIds": [],
-    "followUpNote": "Concludes the roadside couch / Hyde Island encounter (started at Pin #67). No further follow-up."
+    "followUpNote": "Concludes the roadside couch / Hyde Island encounter (started at Pin #67). No further follow-up.",
+    "guideUrl": "https://www.powerpyx.com/gta-6-hyde-island-kidnapping-easter-egg/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Hyde Island Kidnapping Easter Egg"
   },
   {
     "id": 69,
@@ -1468,7 +1878,10 @@
     "category": "random",
     "region": "Vice City (Downtown / Crosstown)",
     "landmark": "Mirimar Drive",
-    "coords": [684, 514],
+    "coords": [
+      684,
+      514
+    ],
     "timeOfDay": "night",
     "timeLabel": "Night · Chapter 3+",
     "protagonist": "either",
@@ -1478,7 +1891,8 @@
       "Listen for police sirens and shouting around a cornered costumed NPC and choose whether to intervene."
     ],
     "followUpIds": [],
-    "followUpNote": "Standalone random encounter (no follow-up encounter)."
+    "followUpNote": "Standalone random encounter (no follow-up encounter).",
+    "guideQuery": "GTA 6 Mirimar Drive Cornered Mascot Random Encounter"
   },
   {
     "id": 70,
@@ -1486,7 +1900,10 @@
     "category": "random",
     "region": "Vice City (Downtown)",
     "landmark": "NE 3rd Street",
-    "coords": [696, 522],
+    "coords": [
+      696,
+      522
+    ],
     "timeOfDay": "day",
     "timeLabel": "Daytime",
     "protagonist": "either",
@@ -1496,7 +1913,8 @@
       "Use Focus (L3 + R3) if you hear an angry dispute over a car repossession."
     ],
     "followUpIds": [],
-    "followUpNote": "Standalone random encounter (no follow-up encounter)."
+    "followUpNote": "Standalone random encounter (no follow-up encounter).",
+    "guideQuery": "GTA 6 Downtown Repo Man NE 3rd Street Random Encounter"
   },
   {
     "id": 71,
@@ -1504,7 +1922,10 @@
     "category": "random",
     "region": "Vice City (Peacock Bay)",
     "landmark": "Highway shoulder near Peacock Bay",
-    "coords": [648, 660],
+    "coords": [
+      648,
+      660
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
     "protagonist": "either",
@@ -1514,7 +1935,8 @@
       "Stop at the wrecked Sahara van if you hear the driver calling for help."
     ],
     "followUpIds": [],
-    "followUpNote": "Standalone roadside encounter (no follow-up pin)."
+    "followUpNote": "Standalone roadside encounter (no follow-up pin).",
+    "guideQuery": "GTA 6 Crashed Sahara Delivery Van Peacock Bay Random Encounter"
   },
   {
     "id": 72,
@@ -1522,7 +1944,10 @@
     "category": "random",
     "region": "Vice City (Stockyard)",
     "landmark": "Metro Vice City boulevard",
-    "coords": [712, 444],
+    "coords": [
+      712,
+      444
+    ],
     "timeOfDay": "night",
     "timeLabel": "Evening & Night",
     "protagonist": "either",
@@ -1532,7 +1957,8 @@
       "Stop nearby as the roadside test unfolds—and check the pulled-over car's trunk before leaving."
     ],
     "followUpIds": [],
-    "followUpNote": "Standalone random encounter (no follow-up encounter)."
+    "followUpNote": "Standalone random encounter (no follow-up encounter).",
+    "guideQuery": "GTA 6 Roadside Sobriety Test Stop Random Encounter"
   },
   {
     "id": 73,
@@ -1540,7 +1966,10 @@
     "category": "random",
     "region": "Vice City (La Perle)",
     "landmark": "La Perle storefront strip",
-    "coords": [674, 462],
+    "coords": [
+      674,
+      462
+    ],
     "timeOfDay": "night",
     "timeLabel": "Night",
     "protagonist": "either",
@@ -1550,7 +1979,8 @@
       "Listen for alarms or a tow truck yanking an ATM off the wall."
     ],
     "followUpIds": [],
-    "followUpNote": "Standalone random encounter (no follow-up encounter)."
+    "followUpNote": "Standalone random encounter (no follow-up encounter).",
+    "guideQuery": "GTA 6 Tow Truck ATM Heist La Perle Random Encounter"
   },
   {
     "id": 74,
@@ -1558,7 +1988,10 @@
     "category": "random",
     "region": "Vice City (Causeways)",
     "landmark": "Downtown & Starfish Island Causeway",
-    "coords": [748, 528],
+    "coords": [
+      748,
+      528
+    ],
     "timeOfDay": "day",
     "timeLabel": "Daytime",
     "protagonist": "either",
@@ -1568,7 +2001,8 @@
       "Intercept the armored transport before it reaches its drop point."
     ],
     "followUpIds": [],
-    "followUpNote": "Repeatable dynamic world event (no follow-up pin)."
+    "followUpNote": "Repeatable dynamic world event (no follow-up pin).",
+    "guideQuery": "GTA 6 Vice City Armored Security Van Random Event"
   },
   {
     "id": 75,
@@ -1576,7 +2010,10 @@
     "category": "random",
     "region": "Mariana County (Hamlet NW)",
     "landmark": "Wooded trail NW of Hamlet",
-    "coords": [526, 672],
+    "coords": [
+      526,
+      672
+    ],
     "timeOfDay": "day",
     "timeLabel": "Daytime",
     "protagonist": "either",
@@ -1586,7 +2023,8 @@
       "Use Focus (L3 + R3) when you hear shouting or a stray gunshot."
     ],
     "followUpIds": [],
-    "followUpNote": "Standalone random encounter (no follow-up encounter)."
+    "followUpNote": "Standalone random encounter (no follow-up encounter).",
+    "guideQuery": "GTA 6 Distressed Hunter Hamlet Woods Random Encounter"
   },
   {
     "id": 76,
@@ -1594,7 +2032,10 @@
     "category": "random",
     "region": "Leonida Keys (Key Lento)",
     "landmark": "Key Lento harbor piers",
-    "coords": [584, 826],
+    "coords": [
+      584,
+      826
+    ],
     "timeOfDay": "day",
     "timeLabel": "Daytime / Evening",
     "protagonist": "either",
@@ -1604,7 +2045,8 @@
       "Approach the belligerent sailor if you hear slurred shouting near the docks."
     ],
     "followUpIds": [],
-    "followUpNote": "Standalone random encounter (no follow-up encounter)."
+    "followUpNote": "Standalone random encounter (no follow-up encounter).",
+    "guideQuery": "GTA 6 Rowdy Sailor Key Lento Docks Random Encounter"
   },
   {
     "id": 77,
@@ -1615,7 +2057,10 @@
     "strandTotal": 2,
     "region": "Vice City (Balsero)",
     "landmark": "Leonida Auto World, Balsero",
-    "coords": [592, 514],
+    "coords": [
+      592,
+      514
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime · Chapter 3+",
     "protagonist": "either",
@@ -1625,9 +2070,14 @@
       "Visit Randy Kozlov at Leonida Auto World in Balsero or open Map > Robberies > Randy's Wish List for target vehicle tips.",
       "Deliver undamaged cars (stop by a repair bay just north of the showroom if needed) and watch for follow-up contracts like '¡Dale Mamba!' in Leaf Links."
     ],
-    "followUpIds": [78],
+    "followUpIds": [
+      78
+    ],
     "followUpNote": "Follow-up: Pin #78 (Randy Kozlov — Part 2: Delivery Day) at Millport Docks.",
-    "isCoreTrophyStrand": false
+    "isCoreTrophyStrand": false,
+    "guideUrl": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Randys Wish List Car Locations walkthrough"
   },
   {
     "id": 78,
@@ -1638,7 +2088,10 @@
     "strandTotal": 2,
     "region": "Lummox County (Millport)",
     "landmark": "Millport export docks",
-    "coords": [694, 236],
+    "coords": [
+      694,
+      236
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime · Chapter 3+ Finale",
     "protagonist": "either",
@@ -1650,7 +2103,10 @@
     "prerequisiteId": 77,
     "followUpIds": [],
     "followUpNote": "Final mission in Randy Kozlov's export strand (started at Pin #77). No further follow-up.",
-    "isCoreTrophyStrand": false
+    "isCoreTrophyStrand": false,
+    "guideUrl": "https://www.powerpyx.com/gta-6-delivery-day-meet-randy-walkthrough/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Delivery Day Meet Randy Kozlov walkthrough"
   },
   {
     "id": 79,
@@ -1658,7 +2114,10 @@
     "category": "event",
     "region": "Port Gellhorn",
     "landmark": "Corner house off Gellhorn Ave (N of Stash House)",
-    "coords": [278, 336],
+    "coords": [
+      278,
+      336
+    ],
     "timeOfDay": "late-night",
     "timeLabel": "Late Night · 22:00–04:00",
     "protagonist": "solo",
@@ -1669,7 +2128,10 @@
       "Look for 'Welcome to the Hellhole!' painted near the doorway, step into the red-lit garage, talk to the two NPCs inside, and play along."
     ],
     "followUpIds": [],
-    "followUpNote": "Standalone secret encounter (grants permanent Max Health boost & unique shotgun; no follow-up pin)."
+    "followUpNote": "Standalone secret encounter (grants permanent Max Health boost & unique shotgun; no follow-up pin).",
+    "guideUrl": "https://www.gtabase.com/gta-6/strangers/defeat-satan",
+    "guideLabel": "GTABase",
+    "guideQuery": "GTA 6 Circles of Hell Welcome to the Hellhole Garage Defeat Satan"
   },
   {
     "id": 80,
@@ -1677,7 +2139,10 @@
     "category": "event",
     "region": "Lummox County",
     "landmark": "East/SE shore of Lake Tallaloko (N of Millport)",
-    "coords": [644, 196],
+    "coords": [
+      644,
+      196
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
     "protagonist": "either",
@@ -1688,7 +2153,10 @@
       "Complete the resulting obstacle course sequence to earn a permanent Max Stamina boost."
     ],
     "followUpIds": [],
-    "followUpNote": "Standalone secret encounter (no follow-up pin)."
+    "followUpNote": "Standalone secret encounter (no follow-up pin).",
+    "guideUrl": "https://www.powerpyx.com/gta-6-mushroom-easter-egg/",
+    "guideLabel": "PowerPyx",
+    "guideQuery": "GTA 6 Lake Tallaloko Mystery Box Mind Maze Mushroom Easter Egg"
   },
   {
     "id": 81,
@@ -1696,7 +2164,10 @@
     "category": "event",
     "region": "Vice Beach (Ocean Beach)",
     "landmark": "Sunlite Motel, Shore Drive (opposite Sandy Muscles Gym)",
-    "coords": [848, 532],
+    "coords": [
+      848,
+      532
+    ],
     "timeOfDay": "day",
     "timeLabel": "Midday · 12:00–13:00",
     "protagonist": "solo",
@@ -1707,7 +2178,10 @@
       "Round the alley to the front street to trigger the commotion outside, then head back upstairs to enter the now-unlocked room."
     ],
     "followUpIds": [],
-    "followUpNote": "Standalone secret encounter (yields suppressed Little Friend W-10 SMG; no follow-up pin)."
+    "followUpNote": "Standalone secret encounter (yields suppressed Little Friend W-10 SMG; no follow-up pin).",
+    "guideUrl": "https://www.gtabase.com/gta-6/strangers/scarlet-sun",
+    "guideLabel": "GTABase",
+    "guideQuery": "GTA 6 Sunlite Motel Scarlet Sun Staircase Encounter"
   },
   {
     "id": 82,
@@ -1715,7 +2189,10 @@
     "category": "event",
     "region": "Mariana County (Capri)",
     "landmark": "Beacon Circle (near Bean Machine & Living Statue)",
-    "coords": [276, 536],
+    "coords": [
+      276,
+      536
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime · Casual attire",
     "protagonist": "either",
@@ -1728,7 +2205,10 @@
     "followUpIds": [],
     "followUpNote": "Standalone secret mission (no follow-up pin).",
     "missable": true,
-    "missableNote": "Contains the missable CPD Moreland 850 shotgun during the off-site escape sequence."
+    "missableNote": "Contains the missable CPD Moreland 850 shotgun during the off-site escape sequence.",
+    "guideUrl": "https://www.gtabase.com/gta-6/strangers/by-invitation-only",
+    "guideLabel": "GTABase",
+    "guideQuery": "GTA 6 By Invitation Only Capri Living Statue Mission"
   },
   {
     "id": 83,
@@ -1736,7 +2216,10 @@
     "category": "random",
     "region": "Kelly County (Port Gellhorn East)",
     "landmark": "Woods SE of Gellhorn Roadhouse (near I-404 roadworks)",
-    "coords": [328, 388],
+    "coords": [
+      328,
+      388
+    ],
     "timeOfDay": "day",
     "timeLabel": "Daytime · Listen for gunfire",
     "protagonist": "either",
@@ -1746,7 +2229,8 @@
       "Listen for distant gunshots and shouting, click L3 + R3 (Focus) to locate the makeshift range in the trees, and beat the trio in the $250 iguana-shooting contest."
     ],
     "followUpIds": [],
-    "followUpNote": "Standalone random encounter (grants permanent Max Focus boost; no follow-up pin)."
+    "followUpNote": "Standalone random encounter (grants permanent Max Focus boost; no follow-up pin).",
+    "guideQuery": "GTA 6 Leonida Ecological Society Ecology 101 Shooting Contest"
   },
   {
     "id": 84,
@@ -1754,7 +2238,10 @@
     "category": "random",
     "region": "Leonida Keys (Shoeless Keys)",
     "landmark": "Western Shoeless Keys sandy islet (NW of Key Lento)",
-    "coords": [586, 756],
+    "coords": [
+      586,
+      756
+    ],
     "timeOfDay": "day",
     "timeLabel": "Daytime",
     "protagonist": "either",
@@ -1764,7 +2251,8 @@
       "Approach the NPC filming on the southeastern shore, play along with the dialogue choices, and pick up the nearby spray bottle when asked."
     ],
     "followUpIds": [],
-    "followUpNote": "Standalone random encounter (grants permanent +3% Focus boost; no follow-up pin)."
+    "followUpNote": "Standalone random encounter (grants permanent +3% Focus boost; no follow-up pin).",
+    "guideQuery": "GTA 6 Shoeless Keys Merman Random Encounter"
   },
   {
     "id": 85,
@@ -1772,7 +2260,10 @@
     "category": "random",
     "region": "Mariana County (Belpoint Island)",
     "landmark": "Northern dock shack, Belpoint Island",
-    "coords": [164, 550],
+    "coords": [
+      164,
+      550
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
     "protagonist": "either",
@@ -1782,7 +2273,8 @@
       "Listen for a frantic monologue coming from a barricaded dock shack and engage via the window dialogue prompts."
     ],
     "followUpIds": [],
-    "followUpNote": "Standalone ambient random encounter (no follow-up pin)."
+    "followUpNote": "Standalone ambient random encounter (no follow-up pin).",
+    "guideQuery": "GTA 6 Belpoint Island Dock Shack Productivity Rant Random Encounter"
   },
   {
     "id": 86,
@@ -1790,7 +2282,10 @@
     "category": "event",
     "region": "Mariana County (Grassrivers)",
     "landmark": "Mill Station Radar Base (N of Watson Bay)",
-    "coords": [434, 686],
+    "coords": [
+      434,
+      686
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime",
     "protagonist": "either",
@@ -1800,7 +2295,10 @@
       "Slip past the perimeter via the broken fence/security checkpoint, climb the ladder to the roof hatch, clear the lower rooms, and check the tray next to the examination chair."
     ],
     "followUpIds": [],
-    "followUpNote": "Standalone secret facility event (grants permanent Max Health boost & Hostile Super400 shotgun; no follow-up pin)."
+    "followUpNote": "Standalone secret facility event (grants permanent Max Health boost & Hostile Super400 shotgun; no follow-up pin).",
+    "guideUrl": "https://www.gtabase.com/gta-6/articles/all-permanent-stat-boost-missions-in-gta-6",
+    "guideLabel": "GTABase",
+    "guideQuery": "GTA 6 Mill Station Radar Base Secret Lab Hostile Super400"
   },
   {
     "id": 87,
@@ -1811,7 +2309,10 @@
     "strandTotal": 3,
     "region": "Leonard County (Sharktooth Island)",
     "landmark": "Sharktooth Island sandbar (N of Waning Sands)",
-    "coords": [758, 272],
+    "coords": [
+      758,
+      272
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime · Chapter 3+",
     "protagonist": "either",
@@ -1821,8 +2322,13 @@
       "Enter keypad code 010317 at the fenced bunker, restore power inside, and open the safe for the next coordinates."
     ],
     "prerequisiteId": 34,
-    "followUpIds": [88],
-    "followUpNote": "Follow-up: Pin #88 (Project Rumba — Part 3: Big Pine IAA Black Site) to complete the mystery."
+    "followUpIds": [
+      88
+    ],
+    "followUpNote": "Follow-up: Pin #88 (Project Rumba — Part 3: Big Pine IAA Black Site) to complete the mystery.",
+    "guideUrl": "https://www.gtabase.com/gta-6/strangers/project-rumba-brainwashing",
+    "guideLabel": "GTABase",
+    "guideQuery": "GTA 6 Project Rumba Sharktooth Island Bunker Code"
   },
   {
     "id": 88,
@@ -1833,7 +2339,10 @@
     "strandTotal": 3,
     "region": "Mariana County (Big Pine)",
     "landmark": "Woods south of SR-82 near Big Pine",
-    "coords": [396, 642],
+    "coords": [
+      396,
+      642
+    ],
     "timeOfDay": "anytime",
     "timeLabel": "Anytime · After Pin #87",
     "protagonist": "either",
@@ -1845,6 +2354,9 @@
     ],
     "prerequisiteId": 87,
     "followUpIds": [],
-    "followUpNote": "Final bunker in Jose Bermudez's Project Rumba sequence (Pin #34 → Pin #87 → Pin #88). No further follow-up."
+    "followUpNote": "Final bunker in Jose Bermudez's Project Rumba sequence (Pin #34 → Pin #87 → Pin #88). No further follow-up.",
+    "guideUrl": "https://www.gtabase.com/gta-6/strangers/project-rumba-brainwashing",
+    "guideLabel": "GTABase",
+    "guideQuery": "GTA 6 Project Rumba Big Pine IAA Black Site Bunker"
   }
 ]

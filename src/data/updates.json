@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-12-07-v4",
+    "date": "2026-12-07",
+    "title": "Encounter Guides & YouTube Links on Every Pin",
+    "summary": "Added direct walkthrough links and encounter-specific YouTube video guides inside every pin's details panel (#1–#88).",
+    "addedPinIds": [],
+    "highlights": [
+      "Verified direct PowerPyx & GTABase walkthrough links on 50 Strangers & Freaks and secret event pins (#1–#37, #40, #49, #67–#68, #77–#82, #86–#88)",
+      "Clean YouTube-only video guide links on discoveries covered exclusively on YouTube (#38–#39, #41–#48, #50–#66, #69–#76, #83–#85)",
+      "External guide links include a spoiler-warning note while keeping pin cards spoiler-light"
+    ]
+  },
+  {
     "id": "2026-12-06-v3",
     "date": "2026-12-06",
     "title": "12 New Strangers, Secret Events & Stat-Boost Encounters",
